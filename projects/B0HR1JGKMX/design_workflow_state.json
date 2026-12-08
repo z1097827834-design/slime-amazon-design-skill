@@ -3,11 +3,18 @@
   "skill_version": "1.0.0",
   "mode": "FULL_FLOW",
   "project_root": "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX",
-  "updated_at": "2026-12-08T09:35:49",
+  "updated_at": "2026-12-08T09:43:50",
   "active_run": {
     "path": "active_run.json",
     "run_identity": "B0HR1JGKMX-美国站-主图Aplus-20261208",
     "active_paths": [
+      "a_plus_premium_desktop",
+      "main_1x1",
+      "main_portrait",
+      "preview",
+      "prompts",
+      "raw_generated",
+      "workers",
       "素材",
       "输出/B0HR1JGKMX-美国站-主图Aplus-20261208"
     ],
@@ -16,13 +23,29 @@
     "workflow_version": "1.0.0",
     "errors": []
   },
-  "stage": "STYLE_CHOICE",
-  "stage_label": "Style choice",
-  "stage_reason": "All three representative samples exist, but the user has not selected the production style.",
-  "blocked": true,
-  "blocked_reason": "All three representative samples exist, but the user has not selected the production style.",
+  "stage": "IMAGE_GENERATION_PARTIAL",
+  "stage_label": "Three-lane raw generation queue",
+  "stage_reason": "Prompt QC passed. NO_SMOKE_GATES keeps every independent MAIN and A+ slot ready; finished-image QC waits until all raw outputs exist.",
+  "blocked": false,
+  "blocked_reason": null,
   "missing": [
-    "selected style A, B, or C"
+    "MP01",
+    "MP02",
+    "MP03",
+    "MP04",
+    "MP05",
+    "MP06",
+    "MP07",
+    "AP01",
+    "AP02",
+    "AP03",
+    "AP04",
+    "AP05",
+    "AP06",
+    "AP07",
+    "AP08",
+    "AP09",
+    "AP10"
   ],
   "completed": [
     "product photo folder",
@@ -45,10 +68,20 @@
     "style sample A",
     "style sample B",
     "style sample C",
-    "generation ledger"
+    "generation ledger",
+    "scheduler state",
+    "selected style",
+    "production handoff",
+    "production context pack",
+    "production plan",
+    "layout matrix",
+    "prompt docs",
+    "prompt QC",
+    "deterministic preflight",
+    "partial manifest"
   ],
-  "next_action": "Ask the user to choose one style. Do not start formal production until a style is selected.",
-  "selected_style": null,
+  "next_action": "Keep 3 thin IMAGE_WORKER lane(s) filled from one unified queue and refill on completion. Each worker only calls image2 and returns a MINIMAL_GENERATION_RECEIPT.",
+  "selected_style": "A",
   "production_scope": {
     "valid": true,
     "path": "production_scope.json",
@@ -71,7 +104,13 @@
         "module_count": 7,
         "desktop_image_count": 10,
         "mobile_image_count": 0,
-        "carousel_assignment_status": "DEFERRED_TO_LAYOUT_MATRIX"
+        "carousel_assignment_status": "RESOLVED",
+        "carousel_modules": [
+          {
+            "module_id": 7,
+            "slides": 4
+          }
+        ]
       }
     }
   },
@@ -110,27 +149,143 @@
     "errors": []
   },
   "production_plan": {
-    "valid": false,
-    "path": null,
-    "errors": [
-      "file is missing"
-    ]
+    "valid": true,
+    "path": "production_plan.json",
+    "errors": []
   },
   "scheduler_state": {
-    "valid": false,
-    "path": null,
-    "recommended_child_workers": null,
+    "valid": true,
+    "path": "scheduler_state.json",
+    "recommended_child_workers": 3,
     "hard_max_child_workers": 3,
-    "errors": [
-      "file is missing"
-    ]
+    "errors": []
   },
   "deterministic_preflight": {
     "valid": false,
-    "path": null,
-    "status": null,
+    "path": "preview/preflight_qc.json",
+    "status": "FAIL",
     "errors": [
-      "file is missing"
+      "preflight_qc.json status must be PASS or NEEDS_VISUAL_QC",
+      "preflight_qc.json slots[7].exists must be true",
+      "preflight_qc.json slots[7].sha256 is invalid",
+      "preflight_qc.json slots[7].dimensions must contain two positive integers",
+      "preflight_qc.json slots[7].dimension_status is not acceptable",
+      "preflight_qc.json slots[7].ocr_status cannot be NOT_REQUIRED when production_plan.json declares image_embedded_copy",
+      "preflight_qc.json slots[7].inspection_path does not exist",
+      "preflight_qc.json slots[7].errors must be an empty list",
+      "preflight_qc.json slots[8].exists must be true",
+      "preflight_qc.json slots[8].sha256 is invalid",
+      "preflight_qc.json slots[8].dimensions must contain two positive integers",
+      "preflight_qc.json slots[8].dimension_status is not acceptable",
+      "preflight_qc.json slots[8].ocr_status cannot be NOT_REQUIRED when production_plan.json declares image_embedded_copy",
+      "preflight_qc.json slots[8].inspection_path does not exist",
+      "preflight_qc.json slots[8].errors must be an empty list",
+      "preflight_qc.json slots[9].exists must be true",
+      "preflight_qc.json slots[9].sha256 is invalid",
+      "preflight_qc.json slots[9].dimensions must contain two positive integers",
+      "preflight_qc.json slots[9].dimension_status is not acceptable",
+      "preflight_qc.json slots[9].ocr_status cannot be NOT_REQUIRED when production_plan.json declares image_embedded_copy",
+      "preflight_qc.json slots[9].inspection_path does not exist",
+      "preflight_qc.json slots[9].errors must be an empty list",
+      "preflight_qc.json slots[10].exists must be true",
+      "preflight_qc.json slots[10].sha256 is invalid",
+      "preflight_qc.json slots[10].dimensions must contain two positive integers",
+      "preflight_qc.json slots[10].dimension_status is not acceptable",
+      "preflight_qc.json slots[10].ocr_status cannot be NOT_REQUIRED when production_plan.json declares image_embedded_copy",
+      "preflight_qc.json slots[10].inspection_path does not exist",
+      "preflight_qc.json slots[10].errors must be an empty list",
+      "preflight_qc.json slots[11].exists must be true",
+      "preflight_qc.json slots[11].sha256 is invalid",
+      "preflight_qc.json slots[11].dimensions must contain two positive integers",
+      "preflight_qc.json slots[11].dimension_status is not acceptable",
+      "preflight_qc.json slots[11].ocr_status cannot be NOT_REQUIRED when production_plan.json declares image_embedded_copy",
+      "preflight_qc.json slots[11].inspection_path does not exist",
+      "preflight_qc.json slots[11].errors must be an empty list",
+      "preflight_qc.json slots[12].exists must be true",
+      "preflight_qc.json slots[12].sha256 is invalid",
+      "preflight_qc.json slots[12].dimensions must contain two positive integers",
+      "preflight_qc.json slots[12].dimension_status is not acceptable",
+      "preflight_qc.json slots[12].ocr_status cannot be NOT_REQUIRED when production_plan.json declares image_embedded_copy",
+      "preflight_qc.json slots[12].inspection_path does not exist",
+      "preflight_qc.json slots[12].errors must be an empty list",
+      "preflight_qc.json slots[13].exists must be true",
+      "preflight_qc.json slots[13].sha256 is invalid",
+      "preflight_qc.json slots[13].dimensions must contain two positive integers",
+      "preflight_qc.json slots[13].dimension_status is not acceptable",
+      "preflight_qc.json slots[13].ocr_status cannot be NOT_REQUIRED when production_plan.json declares image_embedded_copy",
+      "preflight_qc.json slots[13].inspection_path does not exist",
+      "preflight_qc.json slots[13].errors must be an empty list",
+      "preflight_qc.json slots[14].exists must be true",
+      "preflight_qc.json slots[14].sha256 is invalid",
+      "preflight_qc.json slots[14].dimensions must contain two positive integers",
+      "preflight_qc.json slots[14].dimension_status is not acceptable",
+      "preflight_qc.json slots[14].ocr_status cannot be NOT_REQUIRED when production_plan.json declares image_embedded_copy",
+      "preflight_qc.json slots[14].inspection_path does not exist",
+      "preflight_qc.json slots[14].errors must be an empty list",
+      "preflight_qc.json slots[15].exists must be true",
+      "preflight_qc.json slots[15].sha256 is invalid",
+      "preflight_qc.json slots[15].dimensions must contain two positive integers",
+      "preflight_qc.json slots[15].dimension_status is not acceptable",
+      "preflight_qc.json slots[15].ocr_status cannot be NOT_REQUIRED when production_plan.json declares image_embedded_copy",
+      "preflight_qc.json slots[15].inspection_path does not exist",
+      "preflight_qc.json slots[15].errors must be an empty list",
+      "preflight_qc.json slots[16].exists must be true",
+      "preflight_qc.json slots[16].sha256 is invalid",
+      "preflight_qc.json slots[16].dimensions must contain two positive integers",
+      "preflight_qc.json slots[16].dimension_status is not acceptable",
+      "preflight_qc.json slots[16].ocr_status cannot be NOT_REQUIRED when production_plan.json declares image_embedded_copy",
+      "preflight_qc.json slots[16].inspection_path does not exist",
+      "preflight_qc.json slots[16].errors must be an empty list",
+      "preflight_qc.json slots[17].exists must be true",
+      "preflight_qc.json slots[17].sha256 is invalid",
+      "preflight_qc.json slots[17].dimensions must contain two positive integers",
+      "preflight_qc.json slots[17].dimension_status is not acceptable",
+      "preflight_qc.json slots[17].ocr_status cannot be NOT_REQUIRED when production_plan.json declares image_embedded_copy",
+      "preflight_qc.json slots[17].inspection_path does not exist",
+      "preflight_qc.json slots[17].errors must be an empty list",
+      "preflight_qc.json slots[18].exists must be true",
+      "preflight_qc.json slots[18].sha256 is invalid",
+      "preflight_qc.json slots[18].dimensions must contain two positive integers",
+      "preflight_qc.json slots[18].dimension_status is not acceptable",
+      "preflight_qc.json slots[18].ocr_status cannot be NOT_REQUIRED when production_plan.json declares image_embedded_copy",
+      "preflight_qc.json slots[18].inspection_path does not exist",
+      "preflight_qc.json slots[18].errors must be an empty list",
+      "preflight_qc.json slots[19].exists must be true",
+      "preflight_qc.json slots[19].sha256 is invalid",
+      "preflight_qc.json slots[19].dimensions must contain two positive integers",
+      "preflight_qc.json slots[19].dimension_status is not acceptable",
+      "preflight_qc.json slots[19].ocr_status cannot be NOT_REQUIRED when production_plan.json declares image_embedded_copy",
+      "preflight_qc.json slots[19].inspection_path does not exist",
+      "preflight_qc.json slots[19].errors must be an empty list",
+      "preflight_qc.json slots[20].exists must be true",
+      "preflight_qc.json slots[20].sha256 is invalid",
+      "preflight_qc.json slots[20].dimensions must contain two positive integers",
+      "preflight_qc.json slots[20].dimension_status is not acceptable",
+      "preflight_qc.json slots[20].ocr_status cannot be NOT_REQUIRED when production_plan.json declares image_embedded_copy",
+      "preflight_qc.json slots[20].inspection_path does not exist",
+      "preflight_qc.json slots[20].errors must be an empty list",
+      "preflight_qc.json slots[21].exists must be true",
+      "preflight_qc.json slots[21].sha256 is invalid",
+      "preflight_qc.json slots[21].dimensions must contain two positive integers",
+      "preflight_qc.json slots[21].dimension_status is not acceptable",
+      "preflight_qc.json slots[21].ocr_status cannot be NOT_REQUIRED when production_plan.json declares image_embedded_copy",
+      "preflight_qc.json slots[21].inspection_path does not exist",
+      "preflight_qc.json slots[21].errors must be an empty list",
+      "preflight_qc.json slots[22].exists must be true",
+      "preflight_qc.json slots[22].sha256 is invalid",
+      "preflight_qc.json slots[22].dimensions must contain two positive integers",
+      "preflight_qc.json slots[22].dimension_status is not acceptable",
+      "preflight_qc.json slots[22].ocr_status cannot be NOT_REQUIRED when production_plan.json declares image_embedded_copy",
+      "preflight_qc.json slots[22].inspection_path does not exist",
+      "preflight_qc.json slots[22].errors must be an empty list",
+      "preflight_qc.json slots[23].exists must be true",
+      "preflight_qc.json slots[23].sha256 is invalid",
+      "preflight_qc.json slots[23].dimensions must contain two positive integers",
+      "preflight_qc.json slots[23].dimension_status is not acceptable",
+      "preflight_qc.json slots[23].ocr_status cannot be NOT_REQUIRED when production_plan.json declares image_embedded_copy",
+      "preflight_qc.json slots[23].inspection_path does not exist",
+      "preflight_qc.json slots[23].errors must be an empty list",
+      "preflight_qc.json errors must be an empty list"
     ]
   },
   "post_generation_qc": {
@@ -140,7 +295,9 @@
     "errors": [
       "qc_product_structure.json: file is missing",
       "qc_copy_style.json: file is missing",
-      "qc_technical.json: file is missing"
+      "qc_technical.json: file is missing",
+      "main_batch_qc_verdict.json: file is missing",
+      "aplus_batch_qc_verdict.json: file is missing"
     ]
   },
   "agent_task_registry": {
@@ -153,14 +310,43 @@
     "failed_tasks": [],
     "task_count": 0
   },
-  "formal_production_active": false,
-  "context_pack_status": "waiting_for_style_choice",
-  "context_pack_files": [],
-  "current_batch": null,
-  "completed_slots": [],
-  "pending_slots": [],
-  "next_slot": null,
-  "can_generate_images": false,
+  "formal_production_active": true,
+  "context_pack_status": "production_started",
+  "context_pack_files": [
+    "production_handoff.md",
+    "production_context_pack.md"
+  ],
+  "current_batch": "MAIN_AND_APLUS",
+  "completed_slots": [
+    "MN01",
+    "MN02",
+    "MN03",
+    "MN04",
+    "MN05",
+    "MN06",
+    "MN07"
+  ],
+  "pending_slots": [
+    "MP01",
+    "MP02",
+    "MP03",
+    "MP04",
+    "MP05",
+    "MP06",
+    "MP07",
+    "AP01",
+    "AP02",
+    "AP03",
+    "AP04",
+    "AP05",
+    "AP06",
+    "AP07",
+    "AP08",
+    "AP09",
+    "AP10"
+  ],
+  "next_slot": "MP01",
+  "can_generate_images": true,
   "generation_route": "DIRECT_IMAGE_INPUT",
   "fallback_generation_route": "VISUAL_CONTEXT_RELAY",
   "generation_gate_policy": "NO_SMOKE_GATES",
@@ -236,6 +422,36 @@
     ],
     "generation ledger": [
       "generation_ledger.jsonl"
+    ],
+    "scheduler state": [
+      "scheduler_state.json"
+    ],
+    "selected style": [
+      "selected_style.md"
+    ],
+    "production handoff": [
+      "production_handoff.md"
+    ],
+    "production context pack": [
+      "production_context_pack.md"
+    ],
+    "production plan": [
+      "production_plan.json"
+    ],
+    "layout matrix": [
+      "完整出图版式规划矩阵.md"
+    ],
+    "prompt docs": [
+      "prompts/full_production_prompts.md"
+    ],
+    "prompt QC": [
+      "prompts/prompt_qc_report.md"
+    ],
+    "deterministic preflight": [
+      "preview/preflight_qc.json"
+    ],
+    "partial manifest": [
+      "preview/partial_production_manifest.json"
     ]
   }
 }

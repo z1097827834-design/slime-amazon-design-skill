@@ -1,0 +1,9 @@
+{
+  "task_id": "IMG-MN01",
+  "slot_id": "MN01",
+  "prompt": "Amazon main image, 1:1 SQUARE, pure white seamless background RGB 255,255,255. STYLE A precision catalog. Two flat steel mounting crossbars lying horizontally, stacked with even spacing at the top of the frame, each CHUNKY with a length-to-height ratio near 4.6:1, showing two round holes near each end, one long rounded slot in each half, a raised central M10x1.0 threaded boss, the embossed grounding symbol and embossed letters GND, one round hole and two small dimples inside a shallow oval recess, bright silver zinc-plated steel with fine stamping texture. Beneath them the full hardware set laid out in tidy aligned rows: exactly 2 hollow M10 threaded pipes, 2 long screws, 2 short screws, 2 green ground screws, 4 black knurled thumb nuts, 2 small silver hex nuts, 4 large hex nuts, 2 internal-tooth lock washers, 4 red wire nuts. Exactly 26 pieces total. Cool even twin soft-box lighting, thin clean highlights, faint short contact shadows. Small clean sans-serif label top-left: 2 PACK. No other text. Strictly forbidden: adding extra screws, extra wire nuts, extra nuts or any part not in the 26-piece kit; changing the 2 bars into 4; turning the long slots into round holes; adding certification logos, UL/ETL badges, model numbers, barcodes, brand marks or watermarks; claiming ceiling-fan or heavy-fixture load ratings; writing 1/8 IP without the M10x1.0 qualifier; thin needle-like crossbars.",
+  "referenced_image_paths": [
+    "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/输出/B0HR1JGKMX-美国站-主图Aplus-20261208/白底参考/main-reference-01.jpg"
+  ],
+  "output_path": "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/MAIN_01_1x1_raw.png"
+}

@@ -1,0 +1,9 @@
+{
+  "task_id": "IMG-AP02",
+  "slot_id": "AP02",
+  "prompt": "Premium A+ module, WIDE HORIZONTAL 1464x600. STYLE A + exploded callout layout. Left: macro of the crossbar's raised threaded boss. Right: exploded stack of the gold M12-to-M10 adapter then the hollow M10 threaded pipe, with thin callout lines and small uppercase labels. Headline: M10x1.0 center thread. Subline: M12 to M10 adapter included. Note that 1/8 IP fixtures need the adapter. Strictly forbidden: adding extra screws, extra wire nuts, extra nuts or any part not in the 26-piece kit; changing the 2 bars into 4; turning the long slots into round holes; adding certification logos, UL/ETL badges, model numbers, barcodes, brand marks or watermarks; claiming ceiling-fan or heavy-fixture load ratings; writing 1/8 IP without the M10x1.0 qualifier; thin needle-like crossbars.",
+  "referenced_image_paths": [
+    "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/输出/B0HR1JGKMX-美国站-主图Aplus-20261208/白底参考/structure-reference-01.jpg"
+  ],
+  "output_path": "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/AP02_raw.png"
+}

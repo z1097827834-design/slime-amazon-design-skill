@@ -1,0 +1,9 @@
+{
+  "task_id": "IMG-MN02",
+  "slot_id": "MN02",
+  "prompt": "Amazon secondary main image, 1:1 SQUARE, clean near-white background. STYLE A + exploded callout layout (R03). Center: extreme close-up of the crossbar's raised central threaded boss, internal thread razor sharp, bright zinc-plated steel. To its upper right, exploded upward in proper order: a gold-toned M12-to-M10 reducing adapter, then a hollow M10 threaded pipe (40 mm). To the lower left, a black 1/8 IP collar loop shown detached and slightly faded to indicate it belongs to the fixture, not the kit. Thin grey callout lines with small uppercase labels pointing at each part. Headline in clean dark-grey sans-serif at top: M10x1.0 CENTER THREAD. Subline: FITS 1/8 IP FIXTURES. Small pill label: ADAPTER INCLUDED. Strictly forbidden: adding extra screws, extra wire nuts, extra nuts or any part not in the 26-piece kit; changing the 2 bars into 4; turning the long slots into round holes; adding certification logos, UL/ETL badges, model numbers, barcodes, brand marks or watermarks; claiming ceiling-fan or heavy-fixture load ratings; writing 1/8 IP without the M10x1.0 qualifier; thin needle-like crossbars.",
+  "referenced_image_paths": [
+    "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/输出/B0HR1JGKMX-美国站-主图Aplus-20261208/白底参考/structure-reference-01.jpg"
+  ],
+  "output_path": "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/MAIN_02_1x1_raw.png"
+}

@@ -1,0 +1,9 @@
+{
+  "task_id": "IMG-MN07",
+  "slot_id": "MN07",
+  "prompt": "Amazon secondary main image, 1:1 SQUARE, clean near-white background. STYLE A. Left half: one crossbar shown at a slight angle with its threaded pipe and two hex nuts, bright zinc-plated steel, true chunky proportions. Right half: two clean horizontal bands. Upper band with a thin-line check icon and the uppercase line WORKS WITH followed by Pendants - Chandeliers - Sconces. Lower band, separated by a hairline rule, with a thin-line X icon and NOT RATED FOR followed by Ceiling fans - Heavy fixtures. Neutral dark-grey type, no other icons. Strictly forbidden: adding extra screws, extra wire nuts, extra nuts or any part not in the 26-piece kit; changing the 2 bars into 4; turning the long slots into round holes; adding certification logos, UL/ETL badges, model numbers, barcodes, brand marks or watermarks; claiming ceiling-fan or heavy-fixture load ratings; writing 1/8 IP without the M10x1.0 qualifier; thin needle-like crossbars.",
+  "referenced_image_paths": [
+    "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/输出/B0HR1JGKMX-美国站-主图Aplus-20261208/白底参考/main-reference-01.jpg"
+  ],
+  "output_path": "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/MAIN_07_1x1_raw.png"
+}

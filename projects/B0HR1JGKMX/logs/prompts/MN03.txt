@@ -1,0 +1,1 @@
+Slot MN03: see prompts/full_production_prompts.md (canonical prompt for this slot).

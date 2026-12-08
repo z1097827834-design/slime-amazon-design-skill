@@ -1,0 +1,245 @@
+{
+  "version": 1,
+  "slots": [
+    {
+      "slot_id": "MN01",
+      "group": "main",
+      "raw_file": "MAIN_01_1x1_raw.png",
+      "output_file": "MAIN_01_1x1.png",
+      "size": [
+        2000,
+        2000
+      ]
+    },
+    {
+      "slot_id": "MN02",
+      "group": "main",
+      "raw_file": "MAIN_02_1x1_raw.png",
+      "output_file": "MAIN_02_1x1.png",
+      "size": [
+        2000,
+        2000
+      ]
+    },
+    {
+      "slot_id": "MN03",
+      "group": "main",
+      "raw_file": "MAIN_03_1x1_raw.png",
+      "output_file": "MAIN_03_1x1.png",
+      "size": [
+        2000,
+        2000
+      ]
+    },
+    {
+      "slot_id": "MN04",
+      "group": "main",
+      "raw_file": "MAIN_04_1x1_raw.png",
+      "output_file": "MAIN_04_1x1.png",
+      "size": [
+        2000,
+        2000
+      ]
+    },
+    {
+      "slot_id": "MN05",
+      "group": "main",
+      "raw_file": "MAIN_05_1x1_raw.png",
+      "output_file": "MAIN_05_1x1.png",
+      "size": [
+        2000,
+        2000
+      ]
+    },
+    {
+      "slot_id": "MN06",
+      "group": "main",
+      "raw_file": "MAIN_06_1x1_raw.png",
+      "output_file": "MAIN_06_1x1.png",
+      "size": [
+        2000,
+        2000
+      ]
+    },
+    {
+      "slot_id": "MN07",
+      "group": "main",
+      "raw_file": "MAIN_07_1x1_raw.png",
+      "output_file": "MAIN_07_1x1.png",
+      "size": [
+        2000,
+        2000
+      ]
+    },
+    {
+      "slot_id": "MP01",
+      "group": "main_portrait",
+      "raw_file": "MAIN_01_4x5_raw.png",
+      "output_file": "MAIN_01_4x5.png",
+      "size": [
+        1600,
+        2000
+      ]
+    },
+    {
+      "slot_id": "MP02",
+      "group": "main_portrait",
+      "raw_file": "MAIN_02_4x5_raw.png",
+      "output_file": "MAIN_02_4x5.png",
+      "size": [
+        1600,
+        2000
+      ]
+    },
+    {
+      "slot_id": "MP03",
+      "group": "main_portrait",
+      "raw_file": "MAIN_03_4x5_raw.png",
+      "output_file": "MAIN_03_4x5.png",
+      "size": [
+        1600,
+        2000
+      ]
+    },
+    {
+      "slot_id": "MP04",
+      "group": "main_portrait",
+      "raw_file": "MAIN_04_4x5_raw.png",
+      "output_file": "MAIN_04_4x5.png",
+      "size": [
+        1600,
+        2000
+      ]
+    },
+    {
+      "slot_id": "MP05",
+      "group": "main_portrait",
+      "raw_file": "MAIN_05_4x5_raw.png",
+      "output_file": "MAIN_05_4x5.png",
+      "size": [
+        1600,
+        2000
+      ]
+    },
+    {
+      "slot_id": "MP06",
+      "group": "main_portrait",
+      "raw_file": "MAIN_06_4x5_raw.png",
+      "output_file": "MAIN_06_4x5.png",
+      "size": [
+        1600,
+        2000
+      ]
+    },
+    {
+      "slot_id": "MP07",
+      "group": "main_portrait",
+      "raw_file": "MAIN_07_4x5_raw.png",
+      "output_file": "MAIN_07_4x5.png",
+      "size": [
+        1600,
+        2000
+      ]
+    },
+    {
+      "slot_id": "AP01",
+      "group": "premium_aplus_desktop",
+      "raw_file": "AP01_raw.png",
+      "output_file": "AP01_1464x600.png",
+      "size": [
+        1464,
+        600
+      ]
+    },
+    {
+      "slot_id": "AP02",
+      "group": "premium_aplus_desktop",
+      "raw_file": "AP02_raw.png",
+      "output_file": "AP02_1464x600.png",
+      "size": [
+        1464,
+        600
+      ]
+    },
+    {
+      "slot_id": "AP03",
+      "group": "premium_aplus_desktop",
+      "raw_file": "AP03_raw.png",
+      "output_file": "AP03_1464x600.png",
+      "size": [
+        1464,
+        600
+      ]
+    },
+    {
+      "slot_id": "AP04",
+      "group": "premium_aplus_desktop",
+      "raw_file": "AP04_raw.png",
+      "output_file": "AP04_1464x600.png",
+      "size": [
+        1464,
+        600
+      ]
+    },
+    {
+      "slot_id": "AP05",
+      "group": "premium_aplus_desktop",
+      "raw_file": "AP05_raw.png",
+      "output_file": "AP05_1464x600.png",
+      "size": [
+        1464,
+        600
+      ]
+    },
+    {
+      "slot_id": "AP06",
+      "group": "premium_aplus_desktop",
+      "raw_file": "AP06_raw.png",
+      "output_file": "AP06_1464x600.png",
+      "size": [
+        1464,
+        600
+      ]
+    },
+    {
+      "slot_id": "AP07",
+      "group": "premium_aplus_desktop",
+      "raw_file": "AP07_raw.png",
+      "output_file": "AP07_1464x600.png",
+      "size": [
+        1464,
+        600
+      ]
+    },
+    {
+      "slot_id": "AP08",
+      "group": "premium_aplus_desktop",
+      "raw_file": "AP08_raw.png",
+      "output_file": "AP08_1464x600.png",
+      "size": [
+        1464,
+        600
+      ]
+    },
+    {
+      "slot_id": "AP09",
+      "group": "premium_aplus_desktop",
+      "raw_file": "AP09_raw.png",
+      "output_file": "AP09_1464x600.png",
+      "size": [
+        1464,
+        600
+      ]
+    },
+    {
+      "slot_id": "AP10",
+      "group": "premium_aplus_desktop",
+      "raw_file": "AP10_raw.png",
+      "output_file": "AP10_1464x600.png",
+      "size": [
+        1464,
+        600
+      ]
+    }
+  ]
+}

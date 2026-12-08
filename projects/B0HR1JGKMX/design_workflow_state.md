@@ -2,18 +2,18 @@
 - Skill version: `1.0.0`
 - Mode: `FULL_FLOW`
 - Run identity: `B0HR1JGKMX-美国站-主图Aplus-20261208`
-- Stage: `STYLE_CHOICE` — Style choice
-- Status: `BLOCKED`
+- Stage: `IMAGE_GENERATION_PARTIAL` — Three-lane raw generation queue
+- Status: `RUNNABLE`
 - Scope: MAIN (1:1: 7, 4:5: 7); A+ Premium 7 modules / 10 desktop / 0 mobile
 - Reference route: `MINIMAL_LIBRARY`
-- Selected style: not selected
-- Current batch: `none`
-- Slot progress: not started
+- Selected style: A
+- Current batch: `MAIN_AND_APLUS`
+- Slot progress: 7/24; next MP01
 - Agent tasks: not used
-- Completed: product photo folder; production scope; reference strategy; reference fidelity lock; product truth; white-background reference images; +15 more
-- Missing: selected style A, B, or C
-- Reason: All three representative samples exist, but the user has not selected the production style.
-- Next action: Ask the user to choose one style. Do not start formal production until a style is selected.
-- Image generation allowed: False
-- Context pack: `waiting_for_style_choice`
-- Updated: 2026-12-08T09:35:49
+- Completed: product photo folder; production scope; reference strategy; reference fidelity lock; product truth; white-background reference images; +25 more
+- Missing: MP01; MP02; MP03; MP04; MP05; MP06; +11 more
+- Reason: Prompt QC passed. NO_SMOKE_GATES keeps every independent MAIN and A+ slot ready; finished-image QC waits until all raw outputs exist.
+- Next action: Keep 3 thin IMAGE_WORKER lane(s) filled from one unified queue and refill on completion. Each worker only calls image2 and returns a MINIMAL_GENERATION_RECEIPT.
+- Image generation allowed: True
+- Context pack: `production_started`
+- Updated: 2026-12-08T09:43:50

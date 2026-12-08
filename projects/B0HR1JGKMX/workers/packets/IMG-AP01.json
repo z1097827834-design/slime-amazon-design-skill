@@ -1,0 +1,9 @@
+{
+  "task_id": "IMG-AP01",
+  "slot_id": "AP01",
+  "prompt": "Premium A+ hero banner, WIDE HORIZONTAL 1464x600 composition. STYLE A precision catalog. The full 26-piece kit spread across a pure white field: two chunky crossbars angled slightly on the left, hardware arranged in a clean grid on the right. Cool even light, thin clean highlights. Title in clean dark-grey sans-serif on the left: Built for the ceiling. Subline: 2-pack 4-inch crossbar kit. Strictly forbidden: adding extra screws, extra wire nuts, extra nuts or any part not in the 26-piece kit; changing the 2 bars into 4; turning the long slots into round holes; adding certification logos, UL/ETL badges, model numbers, barcodes, brand marks or watermarks; claiming ceiling-fan or heavy-fixture load ratings; writing 1/8 IP without the M10x1.0 qualifier; thin needle-like crossbars.",
+  "referenced_image_paths": [
+    "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/输出/B0HR1JGKMX-美国站-主图Aplus-20261208/白底参考/main-reference-01.jpg"
+  ],
+  "output_path": "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/AP01_raw.png"
+}

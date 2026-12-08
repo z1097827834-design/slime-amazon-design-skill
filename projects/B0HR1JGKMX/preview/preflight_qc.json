@@ -1,0 +1,377 @@
+{
+  "version": 1,
+  "status": "FAIL",
+  "max_aspect_correction_pct": 1.0,
+  "ocr_engine": null,
+  "slots": [
+    {
+      "slot_id": "MN01",
+      "output_path": "main_1x1/MAIN_01_1x1.png",
+      "inspection_path": "raw_generated/MAIN_01_1x1_raw.png",
+      "exists": true,
+      "sha256": "b1b05117faf77622ad526005529168085f7abeb63a069790bc8c7d2a7f11c10a",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "dimension_status": "SAME_ASPECT_RESIZE_REQUIRED",
+      "ocr_status": "OCR_UNAVAILABLE",
+      "requires_visual_qc": true,
+      "errors": [],
+      "aspect_error_pct": 0.0
+    },
+    {
+      "slot_id": "MN02",
+      "output_path": "main_1x1/MAIN_02_1x1.png",
+      "inspection_path": "raw_generated/MAIN_02_1x1_raw.png",
+      "exists": true,
+      "sha256": "7b393fe11f5415562cd12514123c6e85700134caf45cafc3c7970dfece4b378b",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "dimension_status": "SAME_ASPECT_RESIZE_REQUIRED",
+      "ocr_status": "OCR_UNAVAILABLE",
+      "requires_visual_qc": true,
+      "errors": [],
+      "aspect_error_pct": 0.0
+    },
+    {
+      "slot_id": "MN03",
+      "output_path": "main_1x1/MAIN_03_1x1.png",
+      "inspection_path": "raw_generated/MAIN_03_1x1_raw.png",
+      "exists": true,
+      "sha256": "fed4f678c46c0a0cbf65f848c0a0fe14081ded6b4948e025d04f84676f79b597",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "dimension_status": "SAME_ASPECT_RESIZE_REQUIRED",
+      "ocr_status": "OCR_UNAVAILABLE",
+      "requires_visual_qc": true,
+      "errors": [],
+      "aspect_error_pct": 0.0
+    },
+    {
+      "slot_id": "MN04",
+      "output_path": "main_1x1/MAIN_04_1x1.png",
+      "inspection_path": "raw_generated/MAIN_04_1x1_raw.png",
+      "exists": true,
+      "sha256": "36e7d65a3e236d7bc298c8fabc50f3e8dc274377ff576c7b43d9391639e3b1b1",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "dimension_status": "SAME_ASPECT_RESIZE_REQUIRED",
+      "ocr_status": "OCR_UNAVAILABLE",
+      "requires_visual_qc": true,
+      "errors": [],
+      "aspect_error_pct": 0.0
+    },
+    {
+      "slot_id": "MN05",
+      "output_path": "main_1x1/MAIN_05_1x1.png",
+      "inspection_path": "raw_generated/MAIN_05_1x1_raw.png",
+      "exists": true,
+      "sha256": "1d01c6468525b120357903a6c49ff8d8bc4c2e1f279f548cda01d89ae7edd305",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "dimension_status": "SAME_ASPECT_RESIZE_REQUIRED",
+      "ocr_status": "OCR_UNAVAILABLE",
+      "requires_visual_qc": true,
+      "errors": [],
+      "aspect_error_pct": 0.0
+    },
+    {
+      "slot_id": "MN06",
+      "output_path": "main_1x1/MAIN_06_1x1.png",
+      "inspection_path": "raw_generated/MAIN_06_1x1_raw.png",
+      "exists": true,
+      "sha256": "6088ddef19b567afe6d5daa3e76b696f2b1121e54b989f4576df918b9e9346b4",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "dimension_status": "SAME_ASPECT_RESIZE_REQUIRED",
+      "ocr_status": "OCR_UNAVAILABLE",
+      "requires_visual_qc": true,
+      "errors": [],
+      "aspect_error_pct": 0.0
+    },
+    {
+      "slot_id": "MN07",
+      "output_path": "main_1x1/MAIN_07_1x1.png",
+      "inspection_path": "raw_generated/MAIN_07_1x1_raw.png",
+      "exists": true,
+      "sha256": "c0fd6e1ee0ffdc3d6cc6b3be8d41e3af9ad3cf1198473e49dd1c4a56adf005e0",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "dimension_status": "SAME_ASPECT_RESIZE_REQUIRED",
+      "ocr_status": "OCR_UNAVAILABLE",
+      "requires_visual_qc": true,
+      "errors": [],
+      "aspect_error_pct": 0.0
+    },
+    {
+      "slot_id": "MP01",
+      "output_path": "main_portrait/MAIN_01_4x5.png",
+      "inspection_path": "raw_generated/MAIN_01_4x5_raw.png",
+      "exists": false,
+      "sha256": null,
+      "dimensions": null,
+      "dimension_status": "NOT_CHECKED",
+      "ocr_status": "NOT_REQUIRED",
+      "requires_visual_qc": false,
+      "errors": [
+        "inspection output file is missing"
+      ]
+    },
+    {
+      "slot_id": "MP02",
+      "output_path": "main_portrait/MAIN_02_4x5.png",
+      "inspection_path": "raw_generated/MAIN_02_4x5_raw.png",
+      "exists": false,
+      "sha256": null,
+      "dimensions": null,
+      "dimension_status": "NOT_CHECKED",
+      "ocr_status": "NOT_REQUIRED",
+      "requires_visual_qc": false,
+      "errors": [
+        "inspection output file is missing"
+      ]
+    },
+    {
+      "slot_id": "MP03",
+      "output_path": "main_portrait/MAIN_03_4x5.png",
+      "inspection_path": "raw_generated/MAIN_03_4x5_raw.png",
+      "exists": false,
+      "sha256": null,
+      "dimensions": null,
+      "dimension_status": "NOT_CHECKED",
+      "ocr_status": "NOT_REQUIRED",
+      "requires_visual_qc": false,
+      "errors": [
+        "inspection output file is missing"
+      ]
+    },
+    {
+      "slot_id": "MP04",
+      "output_path": "main_portrait/MAIN_04_4x5.png",
+      "inspection_path": "raw_generated/MAIN_04_4x5_raw.png",
+      "exists": false,
+      "sha256": null,
+      "dimensions": null,
+      "dimension_status": "NOT_CHECKED",
+      "ocr_status": "NOT_REQUIRED",
+      "requires_visual_qc": false,
+      "errors": [
+        "inspection output file is missing"
+      ]
+    },
+    {
+      "slot_id": "MP05",
+      "output_path": "main_portrait/MAIN_05_4x5.png",
+      "inspection_path": "raw_generated/MAIN_05_4x5_raw.png",
+      "exists": false,
+      "sha256": null,
+      "dimensions": null,
+      "dimension_status": "NOT_CHECKED",
+      "ocr_status": "NOT_REQUIRED",
+      "requires_visual_qc": false,
+      "errors": [
+        "inspection output file is missing"
+      ]
+    },
+    {
+      "slot_id": "MP06",
+      "output_path": "main_portrait/MAIN_06_4x5.png",
+      "inspection_path": "raw_generated/MAIN_06_4x5_raw.png",
+      "exists": false,
+      "sha256": null,
+      "dimensions": null,
+      "dimension_status": "NOT_CHECKED",
+      "ocr_status": "NOT_REQUIRED",
+      "requires_visual_qc": false,
+      "errors": [
+        "inspection output file is missing"
+      ]
+    },
+    {
+      "slot_id": "MP07",
+      "output_path": "main_portrait/MAIN_07_4x5.png",
+      "inspection_path": "raw_generated/MAIN_07_4x5_raw.png",
+      "exists": false,
+      "sha256": null,
+      "dimensions": null,
+      "dimension_status": "NOT_CHECKED",
+      "ocr_status": "NOT_REQUIRED",
+      "requires_visual_qc": false,
+      "errors": [
+        "inspection output file is missing"
+      ]
+    },
+    {
+      "slot_id": "AP01",
+      "output_path": "a_plus_premium_desktop/AP01_1464x600.png",
+      "inspection_path": "raw_generated/AP01_raw.png",
+      "exists": false,
+      "sha256": null,
+      "dimensions": null,
+      "dimension_status": "NOT_CHECKED",
+      "ocr_status": "NOT_REQUIRED",
+      "requires_visual_qc": false,
+      "errors": [
+        "inspection output file is missing"
+      ]
+    },
+    {
+      "slot_id": "AP02",
+      "output_path": "a_plus_premium_desktop/AP02_1464x600.png",
+      "inspection_path": "raw_generated/AP02_raw.png",
+      "exists": false,
+      "sha256": null,
+      "dimensions": null,
+      "dimension_status": "NOT_CHECKED",
+      "ocr_status": "NOT_REQUIRED",
+      "requires_visual_qc": false,
+      "errors": [
+        "inspection output file is missing"
+      ]
+    },
+    {
+      "slot_id": "AP03",
+      "output_path": "a_plus_premium_desktop/AP03_1464x600.png",
+      "inspection_path": "raw_generated/AP03_raw.png",
+      "exists": false,
+      "sha256": null,
+      "dimensions": null,
+      "dimension_status": "NOT_CHECKED",
+      "ocr_status": "NOT_REQUIRED",
+      "requires_visual_qc": false,
+      "errors": [
+        "inspection output file is missing"
+      ]
+    },
+    {
+      "slot_id": "AP04",
+      "output_path": "a_plus_premium_desktop/AP04_1464x600.png",
+      "inspection_path": "raw_generated/AP04_raw.png",
+      "exists": false,
+      "sha256": null,
+      "dimensions": null,
+      "dimension_status": "NOT_CHECKED",
+      "ocr_status": "NOT_REQUIRED",
+      "requires_visual_qc": false,
+      "errors": [
+        "inspection output file is missing"
+      ]
+    },
+    {
+      "slot_id": "AP05",
+      "output_path": "a_plus_premium_desktop/AP05_1464x600.png",
+      "inspection_path": "raw_generated/AP05_raw.png",
+      "exists": false,
+      "sha256": null,
+      "dimensions": null,
+      "dimension_status": "NOT_CHECKED",
+      "ocr_status": "NOT_REQUIRED",
+      "requires_visual_qc": false,
+      "errors": [
+        "inspection output file is missing"
+      ]
+    },
+    {
+      "slot_id": "AP06",
+      "output_path": "a_plus_premium_desktop/AP06_1464x600.png",
+      "inspection_path": "raw_generated/AP06_raw.png",
+      "exists": false,
+      "sha256": null,
+      "dimensions": null,
+      "dimension_status": "NOT_CHECKED",
+      "ocr_status": "NOT_REQUIRED",
+      "requires_visual_qc": false,
+      "errors": [
+        "inspection output file is missing"
+      ]
+    },
+    {
+      "slot_id": "AP07",
+      "output_path": "a_plus_premium_desktop/AP07_1464x600.png",
+      "inspection_path": "raw_generated/AP07_raw.png",
+      "exists": false,
+      "sha256": null,
+      "dimensions": null,
+      "dimension_status": "NOT_CHECKED",
+      "ocr_status": "NOT_REQUIRED",
+      "requires_visual_qc": false,
+      "errors": [
+        "inspection output file is missing"
+      ]
+    },
+    {
+      "slot_id": "AP08",
+      "output_path": "a_plus_premium_desktop/AP08_1464x600.png",
+      "inspection_path": "raw_generated/AP08_raw.png",
+      "exists": false,
+      "sha256": null,
+      "dimensions": null,
+      "dimension_status": "NOT_CHECKED",
+      "ocr_status": "NOT_REQUIRED",
+      "requires_visual_qc": false,
+      "errors": [
+        "inspection output file is missing"
+      ]
+    },
+    {
+      "slot_id": "AP09",
+      "output_path": "a_plus_premium_desktop/AP09_1464x600.png",
+      "inspection_path": "raw_generated/AP09_raw.png",
+      "exists": false,
+      "sha256": null,
+      "dimensions": null,
+      "dimension_status": "NOT_CHECKED",
+      "ocr_status": "NOT_REQUIRED",
+      "requires_visual_qc": false,
+      "errors": [
+        "inspection output file is missing"
+      ]
+    },
+    {
+      "slot_id": "AP10",
+      "output_path": "a_plus_premium_desktop/AP10_1464x600.png",
+      "inspection_path": "raw_generated/AP10_raw.png",
+      "exists": false,
+      "sha256": null,
+      "dimensions": null,
+      "dimension_status": "NOT_CHECKED",
+      "ocr_status": "NOT_REQUIRED",
+      "requires_visual_qc": false,
+      "errors": [
+        "inspection output file is missing"
+      ]
+    }
+  ],
+  "errors": [
+    "MP01: inspection output file is missing",
+    "MP02: inspection output file is missing",
+    "MP03: inspection output file is missing",
+    "MP04: inspection output file is missing",
+    "MP05: inspection output file is missing",
+    "MP06: inspection output file is missing",
+    "MP07: inspection output file is missing",
+    "AP01: inspection output file is missing",
+    "AP02: inspection output file is missing",
+    "AP03: inspection output file is missing",
+    "AP04: inspection output file is missing",
+    "AP05: inspection output file is missing",
+    "AP06: inspection output file is missing",
+    "AP07: inspection output file is missing",
+    "AP08: inspection output file is missing",
+    "AP09: inspection output file is missing",
+    "AP10: inspection output file is missing"
+  ]
+}

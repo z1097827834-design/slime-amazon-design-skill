@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "recommended_child_workers": 3,
+  "hard_max_child_workers": 3,
+  "congestion_level": "THREE_LANE",
+  "reason": "Use all three image lanes; successful latency alone never reduces concurrency.",
+  "transport_error_streak": 0,
+  "policy": "PHASE_BOUNDARY_SCHEDULER",
+  "phase": "IMAGE_GENERATION",
+  "run_identity": "B0HR1JGKMX-美国站-主图Aplus-20261208",
+  "evidence_record_count": 3,
+  "evidence_ledger_sha256": "a01ef9bbebe1960e369558e755ca19ac8baff0bc3d20e0960b7e2f53ca7675b3"
+}

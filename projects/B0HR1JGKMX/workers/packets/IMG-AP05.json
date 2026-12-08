@@ -1,0 +1,9 @@
+{
+  "task_id": "IMG-AP05",
+  "slot_id": "AP05",
+  "prompt": "Premium A+ module, WIDE HORIZONTAL 1464x600, pure white. STYLE A labelled grid. All 26 pieces in one tidy grid with small uppercase count labels beneath each group. Headline left: 26 pieces, nothing else to buy. Strictly forbidden: adding extra screws, extra wire nuts, extra nuts or any part not in the 26-piece kit; changing the 2 bars into 4; turning the long slots into round holes; adding certification logos, UL/ETL badges, model numbers, barcodes, brand marks or watermarks; claiming ceiling-fan or heavy-fixture load ratings; writing 1/8 IP without the M10x1.0 qualifier; thin needle-like crossbars.",
+  "referenced_image_paths": [
+    "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/输出/B0HR1JGKMX-美国站-主图Aplus-20261208/白底参考/main-reference-01.jpg"
+  ],
+  "output_path": "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/AP05_raw.png"
+}

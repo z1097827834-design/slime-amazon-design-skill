@@ -1,0 +1,343 @@
+{
+  "version": 1,
+  "run_identity": "B0HR1JGKMX-美国站-主图Aplus-20261208",
+  "max_parallel_workers": 3,
+  "tasks": [
+    {
+      "task_id": "IMG-MN01",
+      "role": "IMAGE_WORKER",
+      "slot_id": "MN01",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 90,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/MAIN_01_1x1_raw.png"
+      ]
+    },
+    {
+      "task_id": "IMG-MN02",
+      "role": "IMAGE_WORKER",
+      "slot_id": "MN02",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 90,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/MAIN_02_1x1_raw.png"
+      ]
+    },
+    {
+      "task_id": "IMG-MN03",
+      "role": "IMAGE_WORKER",
+      "slot_id": "MN03",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 90,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/MAIN_03_1x1_raw.png"
+      ]
+    },
+    {
+      "task_id": "IMG-MN04",
+      "role": "IMAGE_WORKER",
+      "slot_id": "MN04",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 90,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/MAIN_04_1x1_raw.png"
+      ]
+    },
+    {
+      "task_id": "IMG-MN05",
+      "role": "IMAGE_WORKER",
+      "slot_id": "MN05",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 90,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/MAIN_05_1x1_raw.png"
+      ]
+    },
+    {
+      "task_id": "IMG-MN06",
+      "role": "IMAGE_WORKER",
+      "slot_id": "MN06",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 90,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/MAIN_06_1x1_raw.png"
+      ]
+    },
+    {
+      "task_id": "IMG-MN07",
+      "role": "IMAGE_WORKER",
+      "slot_id": "MN07",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 90,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/MAIN_07_1x1_raw.png"
+      ]
+    },
+    {
+      "task_id": "IMG-MP01",
+      "role": "IMAGE_WORKER",
+      "slot_id": "MP01",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 90,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/MAIN_01_4x5_raw.png"
+      ]
+    },
+    {
+      "task_id": "IMG-MP02",
+      "role": "IMAGE_WORKER",
+      "slot_id": "MP02",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 90,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/MAIN_02_4x5_raw.png"
+      ]
+    },
+    {
+      "task_id": "IMG-MP03",
+      "role": "IMAGE_WORKER",
+      "slot_id": "MP03",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 90,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/MAIN_03_4x5_raw.png"
+      ]
+    },
+    {
+      "task_id": "IMG-MP04",
+      "role": "IMAGE_WORKER",
+      "slot_id": "MP04",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 90,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/MAIN_04_4x5_raw.png"
+      ]
+    },
+    {
+      "task_id": "IMG-MP05",
+      "role": "IMAGE_WORKER",
+      "slot_id": "MP05",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 90,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/MAIN_05_4x5_raw.png"
+      ]
+    },
+    {
+      "task_id": "IMG-MP06",
+      "role": "IMAGE_WORKER",
+      "slot_id": "MP06",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 90,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/MAIN_06_4x5_raw.png"
+      ]
+    },
+    {
+      "task_id": "IMG-MP07",
+      "role": "IMAGE_WORKER",
+      "slot_id": "MP07",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 90,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/MAIN_07_4x5_raw.png"
+      ]
+    },
+    {
+      "task_id": "IMG-AP01",
+      "role": "IMAGE_WORKER",
+      "slot_id": "AP01",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 85,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/AP01_raw.png"
+      ]
+    },
+    {
+      "task_id": "IMG-AP02",
+      "role": "IMAGE_WORKER",
+      "slot_id": "AP02",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 85,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/AP02_raw.png"
+      ]
+    },
+    {
+      "task_id": "IMG-AP03",
+      "role": "IMAGE_WORKER",
+      "slot_id": "AP03",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 85,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/AP03_raw.png"
+      ]
+    },
+    {
+      "task_id": "IMG-AP04",
+      "role": "IMAGE_WORKER",
+      "slot_id": "AP04",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 85,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/AP04_raw.png"
+      ]
+    },
+    {
+      "task_id": "IMG-AP05",
+      "role": "IMAGE_WORKER",
+      "slot_id": "AP05",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 85,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/AP05_raw.png"
+      ]
+    },
+    {
+      "task_id": "IMG-AP06",
+      "role": "IMAGE_WORKER",
+      "slot_id": "AP06",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 85,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/AP06_raw.png"
+      ]
+    },
+    {
+      "task_id": "IMG-AP07",
+      "role": "IMAGE_WORKER",
+      "slot_id": "AP07",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 85,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/AP07_raw.png"
+      ]
+    },
+    {
+      "task_id": "IMG-AP08",
+      "role": "IMAGE_WORKER",
+      "slot_id": "AP08",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 85,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/AP08_raw.png"
+      ]
+    },
+    {
+      "task_id": "IMG-AP09",
+      "role": "IMAGE_WORKER",
+      "slot_id": "AP09",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 85,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/AP09_raw.png"
+      ]
+    },
+    {
+      "task_id": "IMG-AP10",
+      "role": "IMAGE_WORKER",
+      "slot_id": "AP10",
+      "stage": "IMAGE_GENERATION",
+      "depends_on": [],
+      "status": "PLANNED",
+      "estimated_seconds": 85,
+      "independent": true,
+      "parallel_gain": true,
+      "allowed_write_paths": [
+        "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/AP10_raw.png"
+      ]
+    }
+  ]
+}

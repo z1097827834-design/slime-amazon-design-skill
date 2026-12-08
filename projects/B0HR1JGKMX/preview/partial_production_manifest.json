@@ -1,0 +1,86 @@
+{
+  "status": "INCOMPLETE",
+  "base_dir": "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX",
+  "raw_dir": "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated",
+  "slot_manifest": "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/slot_manifest.json",
+  "outputs": [
+    {
+      "group": "main",
+      "path": "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/main_1x1/MAIN_01_1x1.png",
+      "width": 2000,
+      "height": 2000,
+      "sha256": "03ee98461565051ac4599f47e5c579dc6dffc4e9386efdb6102cbe57ebfce884",
+      "slot_id": "MN01"
+    },
+    {
+      "group": "main",
+      "path": "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/main_1x1/MAIN_02_1x1.png",
+      "width": 2000,
+      "height": 2000,
+      "sha256": "d85b2b5372bdfd0219b6942052ad130432eadffcb4ca43535bf55700e5f4f6a6",
+      "slot_id": "MN02"
+    },
+    {
+      "group": "main",
+      "path": "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/main_1x1/MAIN_03_1x1.png",
+      "width": 2000,
+      "height": 2000,
+      "sha256": "0100d721c22868ca05f8049d5dc567ac3192706bd0861f23a524c2c529840f99",
+      "slot_id": "MN03"
+    },
+    {
+      "group": "main",
+      "path": "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/main_1x1/MAIN_04_1x1.png",
+      "width": 2000,
+      "height": 2000,
+      "sha256": "2e7db62a2f65fa2f67cc0f446b6a90e198170b7777a2794738a8231a6d0c2e55",
+      "slot_id": "MN04"
+    },
+    {
+      "group": "main",
+      "path": "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/main_1x1/MAIN_05_1x1.png",
+      "width": 2000,
+      "height": 2000,
+      "sha256": "7f1ed6b2103cacc3474ea9f3cbf18b3bbac87787def80b5f131fd375277794c9",
+      "slot_id": "MN05"
+    },
+    {
+      "group": "main",
+      "path": "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/main_1x1/MAIN_06_1x1.png",
+      "width": 2000,
+      "height": 2000,
+      "sha256": "b00107118a306f118ed1c09a6e881fc57b5aa5b30fb9db4e99213c2478c8ceff",
+      "slot_id": "MN06"
+    },
+    {
+      "group": "main",
+      "path": "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/main_1x1/MAIN_07_1x1.png",
+      "width": 2000,
+      "height": 2000,
+      "sha256": "2b029831bd4fefcd3d9fe4374354691dc565e1a6b27e0399d7fd8c837b58e57c",
+      "slot_id": "MN07"
+    }
+  ],
+  "dimension_corrections": [],
+  "missing": [
+    "MAIN_01_4x5_raw.png",
+    "MAIN_02_4x5_raw.png",
+    "MAIN_03_4x5_raw.png",
+    "MAIN_04_4x5_raw.png",
+    "MAIN_05_4x5_raw.png",
+    "MAIN_06_4x5_raw.png",
+    "MAIN_07_4x5_raw.png",
+    "AP01_raw.png",
+    "AP02_raw.png",
+    "AP03_raw.png",
+    "AP04_raw.png",
+    "AP05_raw.png",
+    "AP06_raw.png",
+    "AP07_raw.png",
+    "AP08_raw.png",
+    "AP09_raw.png",
+    "AP10_raw.png"
+  ],
+  "image2_rework_required": {},
+  "validation_errors": []
+}

@@ -16,6 +16,12 @@
     "module_count": 7,
     "desktop_image_count": 10,
     "mobile_image_count": 0,
-    "carousel_assignment_status": "DEFERRED_TO_LAYOUT_MATRIX"
+    "carousel_assignment_status": "RESOLVED",
+    "carousel_modules": [
+      {
+        "module_id": 7,
+        "slides": 4
+      }
+    ]
   }
 }

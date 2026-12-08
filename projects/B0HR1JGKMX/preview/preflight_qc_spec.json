@@ -1,0 +1,299 @@
+{
+  "version": 1,
+  "slots": [
+    {
+      "slot_id": "MN01",
+      "output_path": "main_1x1/MAIN_01_1x1.png",
+      "target_size": [
+        2000,
+        2000
+      ],
+      "expected_copy": [
+        "2 PACK",
+        "4 INCH CROSSBAR KIT"
+      ]
+    },
+    {
+      "slot_id": "MN02",
+      "output_path": "main_1x1/MAIN_02_1x1.png",
+      "target_size": [
+        2000,
+        2000
+      ],
+      "expected_copy": [
+        "M10x1.0 CENTER THREAD",
+        "FITS 1/8 IP FIXTURES",
+        "ADAPTER INCLUDED"
+      ]
+    },
+    {
+      "slot_id": "MN03",
+      "output_path": "main_1x1/MAIN_03_1x1.png",
+      "target_size": [
+        2000,
+        2000
+      ],
+      "expected_copy": [
+        "FITS 4 IN OCTAGON BOXES",
+        "99 mm / 3.9 in",
+        "94 mm / 3.7 in"
+      ]
+    },
+    {
+      "slot_id": "MN04",
+      "output_path": "main_1x1/MAIN_04_1x1.png",
+      "target_size": [
+        2000,
+        2000
+      ],
+      "expected_copy": [
+        "1 FIX BAR",
+        "2 GROUND",
+        "3 THREAD PIPE",
+        "4 HANG FIXTURE"
+      ]
+    },
+    {
+      "slot_id": "MN05",
+      "output_path": "main_1x1/MAIN_05_1x1.png",
+      "target_size": [
+        2000,
+        2000
+      ],
+      "expected_copy": [
+        "WHAT'S IN THE BOX",
+        "26 PIECES"
+      ]
+    },
+    {
+      "slot_id": "MN06",
+      "output_path": "main_1x1/MAIN_06_1x1.png",
+      "target_size": [
+        2000,
+        2000
+      ],
+      "expected_copy": [
+        "STAMPED GROUND MARK",
+        "1.4 mm STEEL"
+      ]
+    },
+    {
+      "slot_id": "MN07",
+      "output_path": "main_1x1/MAIN_07_1x1.png",
+      "target_size": [
+        2000,
+        2000
+      ],
+      "expected_copy": [
+        "WORKS WITH",
+        "Pendants · Chandeliers · Sconces",
+        "NOT RATED FOR",
+        "Ceiling fans · Heavy fixtures"
+      ]
+    },
+    {
+      "slot_id": "MP01",
+      "output_path": "main_portrait/MAIN_01_4x5.png",
+      "target_size": [
+        1600,
+        2000
+      ],
+      "expected_copy": [
+        "2 PACK",
+        "4 INCH CROSSBAR KIT"
+      ]
+    },
+    {
+      "slot_id": "MP02",
+      "output_path": "main_portrait/MAIN_02_4x5.png",
+      "target_size": [
+        1600,
+        2000
+      ],
+      "expected_copy": [
+        "M10x1.0 CENTER THREAD",
+        "FITS 1/8 IP FIXTURES",
+        "ADAPTER INCLUDED"
+      ]
+    },
+    {
+      "slot_id": "MP03",
+      "output_path": "main_portrait/MAIN_03_4x5.png",
+      "target_size": [
+        1600,
+        2000
+      ],
+      "expected_copy": [
+        "FITS 4 IN OCTAGON BOXES",
+        "99 mm / 3.9 in",
+        "94 mm / 3.7 in"
+      ]
+    },
+    {
+      "slot_id": "MP04",
+      "output_path": "main_portrait/MAIN_04_4x5.png",
+      "target_size": [
+        1600,
+        2000
+      ],
+      "expected_copy": [
+        "1 FIX BAR",
+        "2 GROUND",
+        "3 THREAD PIPE",
+        "4 HANG FIXTURE"
+      ]
+    },
+    {
+      "slot_id": "MP05",
+      "output_path": "main_portrait/MAIN_05_4x5.png",
+      "target_size": [
+        1600,
+        2000
+      ],
+      "expected_copy": [
+        "WHAT'S IN THE BOX",
+        "26 PIECES"
+      ]
+    },
+    {
+      "slot_id": "MP06",
+      "output_path": "main_portrait/MAIN_06_4x5.png",
+      "target_size": [
+        1600,
+        2000
+      ],
+      "expected_copy": [
+        "STAMPED GROUND MARK",
+        "1.4 mm STEEL"
+      ]
+    },
+    {
+      "slot_id": "MP07",
+      "output_path": "main_portrait/MAIN_07_4x5.png",
+      "target_size": [
+        1600,
+        2000
+      ],
+      "expected_copy": [
+        "WORKS WITH",
+        "Pendants · Chandeliers · Sconces",
+        "NOT RATED FOR",
+        "Ceiling fans · Heavy fixtures"
+      ]
+    },
+    {
+      "slot_id": "AP01",
+      "output_path": "a_plus_premium_desktop/AP01_1464x600.png",
+      "target_size": [
+        1464,
+        600
+      ],
+      "expected_copy": [
+        "Built for the ceiling",
+        "2-pack 4-inch crossbar kit"
+      ]
+    },
+    {
+      "slot_id": "AP02",
+      "output_path": "a_plus_premium_desktop/AP02_1464x600.png",
+      "target_size": [
+        1464,
+        600
+      ],
+      "expected_copy": [
+        "M10x1.0 center thread",
+        "M12 to M10 adapter included"
+      ]
+    },
+    {
+      "slot_id": "AP03",
+      "output_path": "a_plus_premium_desktop/AP03_1464x600.png",
+      "target_size": [
+        1464,
+        600
+      ],
+      "expected_copy": [
+        "Grounds on the bar, not the box"
+      ]
+    },
+    {
+      "slot_id": "AP04",
+      "output_path": "a_plus_premium_desktop/AP04_1464x600.png",
+      "target_size": [
+        1464,
+        600
+      ],
+      "expected_copy": [
+        "Slotted for real ceilings"
+      ]
+    },
+    {
+      "slot_id": "AP05",
+      "output_path": "a_plus_premium_desktop/AP05_1464x600.png",
+      "target_size": [
+        1464,
+        600
+      ],
+      "expected_copy": [
+        "26 pieces, nothing else to buy"
+      ]
+    },
+    {
+      "slot_id": "AP06",
+      "output_path": "a_plus_premium_desktop/AP06_1464x600.png",
+      "target_size": [
+        1464,
+        600
+      ],
+      "expected_copy": [
+        "Four steps",
+        "Cut the breaker first"
+      ]
+    },
+    {
+      "slot_id": "AP07",
+      "output_path": "a_plus_premium_desktop/AP07_1464x600.png",
+      "target_size": [
+        1464,
+        600
+      ],
+      "expected_copy": [
+        "Pendants, chandeliers, sconces",
+        "Not rated for ceiling fans"
+      ]
+    },
+    {
+      "slot_id": "AP08",
+      "output_path": "a_plus_premium_desktop/AP08_1464x600.png",
+      "target_size": [
+        1464,
+        600
+      ],
+      "expected_copy": [
+        "For chandeliers"
+      ]
+    },
+    {
+      "slot_id": "AP09",
+      "output_path": "a_plus_premium_desktop/AP09_1464x600.png",
+      "target_size": [
+        1464,
+        600
+      ],
+      "expected_copy": [
+        "For wall sconces"
+      ]
+    },
+    {
+      "slot_id": "AP10",
+      "output_path": "a_plus_premium_desktop/AP10_1464x600.png",
+      "target_size": [
+        1464,
+        600
+      ],
+      "expected_copy": [
+        "For pendants"
+      ]
+    }
+  ]
+}

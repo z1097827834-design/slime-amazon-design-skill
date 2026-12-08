@@ -1,0 +1,9 @@
+{
+  "task_id": "IMG-MN05",
+  "slot_id": "MN05",
+  "prompt": "Amazon secondary main image, 1:1 SQUARE, pure white background. STYLE A + exploded labelled layout (R03). All 26 pieces on an even grid, each row preceded by a small thin-line icon of the part: 2 crossbars, 2 M10 threaded pipes, 2 long screws, 2 short screws, 2 green ground screws, 4 black knurled thumb nuts, 2 small silver hex nuts, 4 large hex nuts, 2 internal-tooth lock washers, 4 red wire nuts. Small uppercase dark-grey labels with counts to the left of each row. Headline top-left: WHAT'S IN THE BOX. Corner chip: 26 PIECES. Strictly forbidden: adding extra screws, extra wire nuts, extra nuts or any part not in the 26-piece kit; changing the 2 bars into 4; turning the long slots into round holes; adding certification logos, UL/ETL badges, model numbers, barcodes, brand marks or watermarks; claiming ceiling-fan or heavy-fixture load ratings; writing 1/8 IP without the M10x1.0 qualifier; thin needle-like crossbars.",
+  "referenced_image_paths": [
+    "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/输出/B0HR1JGKMX-美国站-主图Aplus-20261208/白底参考/main-reference-01.jpg"
+  ],
+  "output_path": "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX/raw_generated/MAIN_05_1x1_raw.png"
+}
