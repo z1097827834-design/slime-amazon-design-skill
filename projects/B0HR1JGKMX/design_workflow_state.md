@@ -2,7 +2,7 @@
 - Skill version: `1.0.0`
 - Mode: `FULL_FLOW`
 - Run identity: `B0HR1JGKMX-美国站-主图Aplus-20261208`
-- Stage: `REFERENCE_APPROVAL` — Reference manual approval
+- Stage: `VISUAL_PREFERENCE_CALIBRATION` — Purpose-based reference discovery
 - Status: `BLOCKED`
 - Scope: MAIN (1:1: 7, 4:5: 7); A+ Premium 7 modules / 10 desktop / 0 mobile
 - Reference route: `MINIMAL_LIBRARY`
@@ -10,10 +10,10 @@
 - Current batch: `none`
 - Slot progress: not started
 - Agent tasks: not used
-- Completed: product photo folder; production scope; reference strategy; reference fidelity lock; product truth; white-background reference images; +7 more
-- Missing: 95_manual_approval.md with Status: APPROVED
-- Reason: The generated white-background reference set still needs explicit user approval.
-- Next action: Show the approved candidates and ask the user to approve or give correction notes.
+- Completed: product photo folder; production scope; reference strategy; reference fidelity lock; product truth; white-background reference images; +12 more
+- Missing: valid stable visual_reference_pool.json v2; approved visual_preference_profile.json; reference search/ratings are pending; do not generate images; visual_preference_profile.json is required
+- Reason: Reference discovery, replacement or simple ratings are still pending.
+- Next action: Show the purpose-specific like/neutral/dislike rater and whole-batch/partial replacement buttons. The user supplies no required written reasons.
 - Image generation allowed: False
 - Context pack: `not_applicable_before_style_choice`
-- Updated: 2026-12-08T08:09:36
+- Updated: 2026-12-08T09:28:14

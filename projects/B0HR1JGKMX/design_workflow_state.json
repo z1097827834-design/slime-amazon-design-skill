@@ -3,7 +3,7 @@
   "skill_version": "1.0.0",
   "mode": "FULL_FLOW",
   "project_root": "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX",
-  "updated_at": "2026-12-08T08:09:36",
+  "updated_at": "2026-12-08T09:28:14",
   "active_run": {
     "path": "active_run.json",
     "run_identity": "B0HR1JGKMX-美国站-主图Aplus-20261208",
@@ -16,13 +16,16 @@
     "workflow_version": "1.0.0",
     "errors": []
   },
-  "stage": "REFERENCE_APPROVAL",
-  "stage_label": "Reference manual approval",
-  "stage_reason": "The generated white-background reference set still needs explicit user approval.",
+  "stage": "VISUAL_PREFERENCE_CALIBRATION",
+  "stage_label": "Purpose-based reference discovery",
+  "stage_reason": "Reference discovery, replacement or simple ratings are still pending.",
   "blocked": true,
-  "blocked_reason": "The generated white-background reference set still needs explicit user approval.",
+  "blocked_reason": "Reference discovery, replacement or simple ratings are still pending.",
   "missing": [
-    "95_manual_approval.md with Status: APPROVED"
+    "valid stable visual_reference_pool.json v2",
+    "approved visual_preference_profile.json",
+    "reference search/ratings are pending; do not generate images",
+    "visual_preference_profile.json is required"
   ],
   "completed": [
     "product photo folder",
@@ -32,14 +35,19 @@
     "product truth",
     "white-background reference images",
     "reference QC",
+    "reference manual approval",
     "product local detail locks",
     "competitor display logic",
+    "self-product selling-point brief",
+    "product facts gate",
     "product facts confirmation",
+    "big-brand design cases",
+    "visual reference pool",
     "style sample A",
     "style sample B",
     "style sample C"
   ],
-  "next_action": "Show the approved candidates and ask the user to approve or give correction notes.",
+  "next_action": "Show the purpose-specific like/neutral/dislike rater and whole-batch/partial replacement buttons. The user supplies no required written reasons.",
   "selected_style": null,
   "production_scope": {
     "valid": true,
@@ -81,13 +89,13 @@
   "visual_preference": {
     "required": true,
     "valid": false,
-    "pool_path": null,
+    "pool_path": "visual_reference_pool.json",
     "profile_path": null,
     "rated_sample_ids": [],
     "pairwise_generation_allowed": false,
     "errors": [
-      "visual_reference_pool.json is required",
-      "new stable visual_reference_pool.json version must be 2"
+      "reference search/ratings are pending; do not generate images",
+      "visual_preference_profile.json is required"
     ]
   },
   "generation_ledger": {
@@ -172,12 +180,13 @@
       "reference_fidelity_lock.json"
     ],
     "product truth": [
-      "产品事实确认.md",
-      "01_product_truth.md"
+      "01_product_truth.md",
+      "产品事实确认.md"
     ],
     "white-background reference images": [
       "素材/main-reference-01.jpg",
       "输出/B0HR1JGKMX-美国站-主图Aplus-20261208/参考图库/contact_sheet.jpg",
+      "输出/B0HR1JGKMX-美国站-主图Aplus-20261208/白底参考/00_参考图对照.jpg",
       "输出/B0HR1JGKMX-美国站-主图Aplus-20261208/白底参考/angle-reference-01.jpg",
       "输出/B0HR1JGKMX-美国站-主图Aplus-20261208/白底参考/main-reference-01.jpg",
       "输出/B0HR1JGKMX-美国站-主图Aplus-20261208/白底参考/structure-reference-01.jpg"
@@ -185,15 +194,31 @@
     "reference QC": [
       "91_reference_qc_report.md"
     ],
+    "reference manual approval": [
+      "95_manual_approval.md"
+    ],
     "product local detail locks": [
       "03_product_detail_locks.md"
     ],
     "competitor display logic": [
-      "竞品卖点与展示逻辑整理.md",
-      "competitor_display_logic.md"
+      "competitor_display_logic.md",
+      "竞品卖点与展示逻辑整理.md"
+    ],
+    "self-product selling-point brief": [
+      "我的产品信息与卖点优先级.md"
+    ],
+    "product facts gate": [
+      "product_facts_gate.md"
     ],
     "product facts confirmation": [
-      "产品事实确认.md"
+      "产品事实确认.md",
+      "product_facts_confirmation.md"
+    ],
+    "big-brand design cases": [
+      "大牌设计案例与版式库.md"
+    ],
+    "visual reference pool": [
+      "visual_reference_pool.json"
     ],
     "style sample A": [
       "输出/B0HR1JGKMX-美国站-主图Aplus-20261208/风格小样/style-A-catalog-clean.jpg"

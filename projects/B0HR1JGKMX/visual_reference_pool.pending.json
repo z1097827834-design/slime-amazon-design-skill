@@ -1,0 +1,76 @@
+{
+  "version": 2,
+  "run_identity": "B0HR1JGKMX-美国站-主图Aplus-20261208",
+  "round": 1,
+  "status": "PENDING_RATING",
+  "samples": [
+    {
+      "id": "R01",
+      "project": "Precision catalog direction (项目内风格小样 A)",
+      "project_url": "https://github.com/z1097827834-design/slime-amazon-design-skill/blob/arena/b4d78a0b-slime-amazon-design-skill/projects/B0HR1JGKMX/%E8%BE%93%E5%87%BA/B0HR1JGKMX-%E7%BE%8E%E5%9B%BD%E7%AB%99-%E4%B8%BB%E5%9B%BEAplus-20261208/%E9%A3%8E%E6%A0%BC%E5%B0%8F%E6%A0%B7/style-A-catalog-clean.jpg",
+      "purposes": [
+        "visual"
+      ],
+      "tags": [
+        "studio-light",
+        "symmetry",
+        "clean-white"
+      ],
+      "evidence": [
+        {
+          "path": "设计参考/R01/visual.jpg",
+          "sha256": "fe9a801dab436b9932c53a85a0ff87cb630ca17b8d054f65ccd5078acf8abd3a",
+          "purpose": "visual"
+        }
+      ],
+      "visual": null,
+      "layout": null
+    },
+    {
+      "id": "R02",
+      "project": "Warm install context (项目内风格小样 B)",
+      "project_url": "https://github.com/z1097827834-design/slime-amazon-design-skill/blob/arena/b4d78a0b-slime-amazon-design-skill/projects/B0HR1JGKMX/%E8%BE%93%E5%87%BA/B0HR1JGKMX-%E7%BE%8E%E5%9B%BD%E7%AB%99-%E4%B8%BB%E5%9B%BEAplus-20261208/%E9%A3%8E%E6%A0%BC%E5%B0%8F%E6%A0%B7/style-B-warm-install.jpg",
+      "purposes": [
+        "layout"
+      ],
+      "tags": [
+        "scene",
+        "context",
+        "one-subject"
+      ],
+      "evidence": [
+        {
+          "path": "设计参考/R02/layout.jpg",
+          "sha256": "dd2f25d894198aad90eb6f10abc0e1942571ebeb287abad6e57fd6ce7fbf2697",
+          "purpose": "layout"
+        }
+      ],
+      "visual": null,
+      "layout": null
+    },
+    {
+      "id": "R03",
+      "project": "Exploded install diagram (卖家提供安装示意图)",
+      "project_url": "https://github.com/z1097827834-design/slime-amazon-design-skill/blob/arena/b4d78a0b-slime-amazon-design-skill/projects/B0HR1JGKMX/%E7%AB%9E%E5%93%81%E7%B4%A0%E6%9D%90/%E5%AE%89%E8%A3%85%E5%8F%82%E8%80%83/install-01-exploded.jpg",
+      "purposes": [
+        "layout"
+      ],
+      "tags": [
+        "exploded-view",
+        "labeled",
+        "callout-lines"
+      ],
+      "evidence": [
+        {
+          "path": "设计参考/R03/layout.jpg",
+          "sha256": "4a9504e72894da961f59c03bfaa0a62cc91ff97303f32746f1a847c3ce75d4d3",
+          "purpose": "layout"
+        }
+      ],
+      "visual": null,
+      "layout": null
+    }
+  ],
+  "excluded_project_urls": [],
+  "excluded_image_sha256": []
+}
