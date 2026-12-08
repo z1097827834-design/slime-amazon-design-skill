@@ -1,0 +1,21 @@
+{
+  "main": {
+    "enabled": true,
+    "ratios": [
+      "1:1",
+      "4:5"
+    ],
+    "count_by_ratio": {
+      "1:1": 7,
+      "4:5": 7
+    }
+  },
+  "aplus": {
+    "enabled": true,
+    "type": "Premium",
+    "module_count": 7,
+    "desktop_image_count": 10,
+    "mobile_image_count": 0,
+    "carousel_assignment_status": "DEFERRED_TO_LAYOUT_MATRIX"
+  }
+}

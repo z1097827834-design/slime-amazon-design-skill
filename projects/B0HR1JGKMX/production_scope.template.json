@@ -1,0 +1,14 @@
+{
+  "_template": true,
+  "_instruction": "Fill all requested counts once, then atomically promote to production_scope.json.",
+  "main": {
+    "enabled": null,
+    "count": null,
+    "count_by_ratio": {},
+    "ratios": []
+  },
+  "aplus": {
+    "enabled": null,
+    "type": null
+  }
+}

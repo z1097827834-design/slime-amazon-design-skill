@@ -1,0 +1,166 @@
+{
+  "state_version": 14,
+  "skill_version": "1.0.0",
+  "mode": "FULL_FLOW",
+  "project_root": "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX",
+  "updated_at": "2026-12-08T08:00:09",
+  "active_run": {
+    "path": "active_run.json",
+    "run_identity": "B0HR1JGKMX-美国站-主图Aplus-20261208",
+    "active_paths": [
+      "输出/B0HR1JGKMX-美国站-主图Aplus-20261208"
+    ],
+    "include_root_files": true,
+    "scoped": true,
+    "workflow_version": "1.0.0",
+    "errors": []
+  },
+  "stage": "INIT",
+  "stage_label": "Project initialization",
+  "stage_reason": "Real product photos are not yet located.",
+  "blocked": true,
+  "blocked_reason": "Real product photos are not yet located.",
+  "missing": [
+    "real product photo folder"
+  ],
+  "completed": [
+    "production scope",
+    "product truth",
+    "competitor display logic",
+    "product facts confirmation"
+  ],
+  "next_action": "Ask for or locate the real product photo folder, then refresh the state.",
+  "selected_style": null,
+  "production_scope": {
+    "valid": true,
+    "path": "production_scope.json",
+    "errors": [],
+    "data": {
+      "main": {
+        "enabled": true,
+        "ratios": [
+          "1:1",
+          "4:5"
+        ],
+        "count_by_ratio": {
+          "1:1": 7,
+          "4:5": 7
+        }
+      },
+      "aplus": {
+        "enabled": true,
+        "type": "Premium",
+        "module_count": 7,
+        "desktop_image_count": 10,
+        "mobile_image_count": 0,
+        "carousel_assignment_status": "DEFERRED_TO_LAYOUT_MATRIX"
+      }
+    }
+  },
+  "reference_strategy": {
+    "valid": false,
+    "path": null,
+    "strategy": null,
+    "errors": [
+      "file is missing"
+    ]
+  },
+  "reference_fidelity_lock": {
+    "valid": false,
+    "path": null,
+    "errors": [
+      "file is missing"
+    ]
+  },
+  "visual_preference": {
+    "required": true,
+    "valid": false,
+    "pool_path": null,
+    "profile_path": null,
+    "rated_sample_ids": [],
+    "pairwise_generation_allowed": false,
+    "errors": [
+      "visual_reference_pool.json is required",
+      "new stable visual_reference_pool.json version must be 2"
+    ]
+  },
+  "generation_ledger": {
+    "valid_for_style_samples": false,
+    "path": null,
+    "valid_branches": [],
+    "errors": [
+      "generation_ledger.jsonl is missing",
+      "style sample ledger requires the current visual_preference_profile.json"
+    ]
+  },
+  "production_plan": {
+    "valid": false,
+    "path": null,
+    "errors": [
+      "file is missing"
+    ]
+  },
+  "scheduler_state": {
+    "valid": false,
+    "path": null,
+    "recommended_child_workers": null,
+    "hard_max_child_workers": 3,
+    "errors": [
+      "file is missing"
+    ]
+  },
+  "deterministic_preflight": {
+    "valid": false,
+    "path": null,
+    "status": null,
+    "errors": [
+      "file is missing"
+    ]
+  },
+  "post_generation_qc": {
+    "valid": false,
+    "profile_count": 0,
+    "failed_slot_ids": [],
+    "errors": [
+      "qc_product_structure.json: file is missing",
+      "qc_copy_style.json: file is missing",
+      "qc_technical.json: file is missing"
+    ]
+  },
+  "agent_task_registry": {
+    "exists": false,
+    "valid": true,
+    "complete": true,
+    "path": null,
+    "errors": [],
+    "pending_tasks": [],
+    "failed_tasks": [],
+    "task_count": 0
+  },
+  "formal_production_active": false,
+  "context_pack_status": "not_applicable_before_style_choice",
+  "context_pack_files": [],
+  "current_batch": null,
+  "completed_slots": [],
+  "pending_slots": [],
+  "next_slot": null,
+  "can_generate_images": false,
+  "generation_route": "DIRECT_IMAGE_INPUT",
+  "fallback_generation_route": "VISUAL_CONTEXT_RELAY",
+  "generation_gate_policy": "NO_SMOKE_GATES",
+  "worker_documents": "ONLY_WHEN_ACTUAL_SUBAGENT_DISPATCH",
+  "artifacts": {
+    "production scope": [
+      "production_scope.json"
+    ],
+    "product truth": [
+      "产品事实确认.md"
+    ],
+    "competitor display logic": [
+      "竞品卖点与展示逻辑整理.md"
+    ],
+    "product facts confirmation": [
+      "产品事实确认.md"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+# Amazon AI Design Workflow State
+- Skill version: `1.0.0`
+- Mode: `FULL_FLOW`
+- Run identity: `B0HR1JGKMX-美国站-主图Aplus-20261208`
+- Stage: `INIT` — Project initialization
+- Status: `BLOCKED`
+- Scope: MAIN (1:1: 7, 4:5: 7); A+ Premium 7 modules / 10 desktop / 0 mobile
+- Reference route: `not decided`
+- Selected style: not selected
+- Current batch: `none`
+- Slot progress: not started
+- Agent tasks: not used
+- Completed: production scope; product truth; competitor display logic; product facts confirmation
+- Missing: real product photo folder
+- Reason: Real product photos are not yet located.
+- Next action: Ask for or locate the real product photo folder, then refresh the state.
+- Image generation allowed: False
+- Context pack: `not_applicable_before_style_choice`
+- Updated: 2026-12-08T08:00:09
