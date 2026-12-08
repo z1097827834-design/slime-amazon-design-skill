@@ -3,7 +3,7 @@
   "skill_version": "1.0.0",
   "mode": "FULL_FLOW",
   "project_root": "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX",
-  "updated_at": "2026-12-08T09:28:14",
+  "updated_at": "2026-12-08T09:35:49",
   "active_run": {
     "path": "active_run.json",
     "run_identity": "B0HR1JGKMX-美国站-主图Aplus-20261208",
@@ -16,16 +16,13 @@
     "workflow_version": "1.0.0",
     "errors": []
   },
-  "stage": "VISUAL_PREFERENCE_CALIBRATION",
-  "stage_label": "Purpose-based reference discovery",
-  "stage_reason": "Reference discovery, replacement or simple ratings are still pending.",
+  "stage": "STYLE_CHOICE",
+  "stage_label": "Style choice",
+  "stage_reason": "All three representative samples exist, but the user has not selected the production style.",
   "blocked": true,
-  "blocked_reason": "Reference discovery, replacement or simple ratings are still pending.",
+  "blocked_reason": "All three representative samples exist, but the user has not selected the production style.",
   "missing": [
-    "valid stable visual_reference_pool.json v2",
-    "approved visual_preference_profile.json",
-    "reference search/ratings are pending; do not generate images",
-    "visual_preference_profile.json is required"
+    "selected style A, B, or C"
   ],
   "completed": [
     "product photo folder",
@@ -43,11 +40,14 @@
     "product facts confirmation",
     "big-brand design cases",
     "visual reference pool",
+    "visual preference profile",
+    "style recommendation",
     "style sample A",
     "style sample B",
-    "style sample C"
+    "style sample C",
+    "generation ledger"
   ],
-  "next_action": "Show the purpose-specific like/neutral/dislike rater and whole-batch/partial replacement buttons. The user supplies no required written reasons.",
+  "next_action": "Ask the user to choose one style. Do not start formal production until a style is selected.",
   "selected_style": null,
   "production_scope": {
     "valid": true,
@@ -88,27 +88,26 @@
   },
   "visual_preference": {
     "required": true,
-    "valid": false,
+    "valid": true,
     "pool_path": "visual_reference_pool.json",
-    "profile_path": null,
-    "rated_sample_ids": [],
+    "profile_path": "visual_preference_profile.json",
+    "rated_sample_ids": [
+      "R01",
+      "R02",
+      "R03"
+    ],
     "pairwise_generation_allowed": false,
-    "errors": [
-      "reference search/ratings are pending; do not generate images",
-      "visual_preference_profile.json is required"
-    ]
+    "errors": []
   },
   "generation_ledger": {
-    "valid_for_style_samples": false,
-    "path": null,
-    "valid_branches": [],
-    "errors": [
-      "generation_ledger.jsonl is missing",
-      "style sample ledger requires the current visual_preference_profile.json",
-      "no successful ledger evidence for style A: 输出/B0HR1JGKMX-美国站-主图Aplus-20261208/风格小样/style-A-catalog-clean.jpg",
-      "no successful ledger evidence for style B: 输出/B0HR1JGKMX-美国站-主图Aplus-20261208/风格小样/style-B-warm-install.jpg",
-      "no successful ledger evidence for style C: 输出/B0HR1JGKMX-美国站-主图Aplus-20261208/风格小样/style-C-trades-proof.jpg"
-    ]
+    "valid_for_style_samples": true,
+    "path": "generation_ledger.jsonl",
+    "valid_branches": [
+      "A",
+      "B",
+      "C"
+    ],
+    "errors": []
   },
   "production_plan": {
     "valid": false,
@@ -155,7 +154,7 @@
     "task_count": 0
   },
   "formal_production_active": false,
-  "context_pack_status": "not_applicable_before_style_choice",
+  "context_pack_status": "waiting_for_style_choice",
   "context_pack_files": [],
   "current_batch": null,
   "completed_slots": [],
@@ -220,14 +219,23 @@
     "visual reference pool": [
       "visual_reference_pool.json"
     ],
+    "visual preference profile": [
+      "visual_preference_profile.json"
+    ],
+    "style recommendation": [
+      "风格推荐_ABC规格.md"
+    ],
     "style sample A": [
-      "输出/B0HR1JGKMX-美国站-主图Aplus-20261208/风格小样/style-A-catalog-clean.jpg"
+      "输出/B0HR1JGKMX-美国站-主图Aplus-20261208/风格小样/style_A_precision_spec.jpg"
     ],
     "style sample B": [
-      "输出/B0HR1JGKMX-美国站-主图Aplus-20261208/风格小样/style-B-warm-install.jpg"
+      "输出/B0HR1JGKMX-美国站-主图Aplus-20261208/风格小样/style_B_warm_install.jpg"
     ],
     "style sample C": [
-      "输出/B0HR1JGKMX-美国站-主图Aplus-20261208/风格小样/style-C-trades-proof.jpg"
+      "输出/B0HR1JGKMX-美国站-主图Aplus-20261208/风格小样/style_C_trades_proof.jpg"
+    ],
+    "generation ledger": [
+      "generation_ledger.jsonl"
     ]
   }
 }

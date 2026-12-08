@@ -2,7 +2,7 @@
   "version": 2,
   "run_identity": "B0HR1JGKMX-美国站-主图Aplus-20261208",
   "round": 1,
-  "status": "PENDING_RATING",
+  "status": "RATED",
   "samples": [
     {
       "id": "R01",
@@ -23,7 +23,7 @@
           "purpose": "visual"
         }
       ],
-      "visual": null,
+      "visual": 1,
       "layout": null
     },
     {
@@ -41,12 +41,12 @@
       "evidence": [
         {
           "path": "设计参考/R02/layout.jpg",
-          "sha256": "dd2f25d894198aad90eb6f10abc0e1942571ebeb287abad6e57fd6ce7fbf2697",
+          "sha256": "dd6fbc018e162df94f474c714524b26f11e6516659280d610ea6c0352ba461ee",
           "purpose": "layout"
         }
       ],
       "visual": null,
-      "layout": null
+      "layout": 0
     },
     {
       "id": "R03",
@@ -68,9 +68,31 @@
         }
       ],
       "visual": null,
-      "layout": null
+      "layout": 1
     }
   ],
   "excluded_project_urls": [],
-  "excluded_image_sha256": []
+  "excluded_image_sha256": [],
+  "rating_submission": {
+    "rater_contract_version": 2,
+    "reference_pool_sha256": "2eb04460c378a55e509d2e97cfb1923f4b2dde779e0ef24b2d6aebeb76fdfdbb",
+    "round": 1,
+    "interaction_mode": "NATIVE_CHAT_FEEDBACK",
+    "user_message": "R01 画面喜欢、R03 排版喜欢；R02 一般",
+    "action": "CONTINUE",
+    "ratings": [
+      {
+        "id": "R01",
+        "visual": 1
+      },
+      {
+        "id": "R02",
+        "layout": 0
+      },
+      {
+        "id": "R03",
+        "layout": 1
+      }
+    ]
+  }
 }

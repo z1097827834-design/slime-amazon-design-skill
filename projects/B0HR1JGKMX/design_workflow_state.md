@@ -2,7 +2,7 @@
 - Skill version: `1.0.0`
 - Mode: `FULL_FLOW`
 - Run identity: `B0HR1JGKMX-美国站-主图Aplus-20261208`
-- Stage: `VISUAL_PREFERENCE_CALIBRATION` — Purpose-based reference discovery
+- Stage: `STYLE_CHOICE` — Style choice
 - Status: `BLOCKED`
 - Scope: MAIN (1:1: 7, 4:5: 7); A+ Premium 7 modules / 10 desktop / 0 mobile
 - Reference route: `MINIMAL_LIBRARY`
@@ -10,10 +10,10 @@
 - Current batch: `none`
 - Slot progress: not started
 - Agent tasks: not used
-- Completed: product photo folder; production scope; reference strategy; reference fidelity lock; product truth; white-background reference images; +12 more
-- Missing: valid stable visual_reference_pool.json v2; approved visual_preference_profile.json; reference search/ratings are pending; do not generate images; visual_preference_profile.json is required
-- Reason: Reference discovery, replacement or simple ratings are still pending.
-- Next action: Show the purpose-specific like/neutral/dislike rater and whole-batch/partial replacement buttons. The user supplies no required written reasons.
+- Completed: product photo folder; production scope; reference strategy; reference fidelity lock; product truth; white-background reference images; +15 more
+- Missing: selected style A, B, or C
+- Reason: All three representative samples exist, but the user has not selected the production style.
+- Next action: Ask the user to choose one style. Do not start formal production until a style is selected.
 - Image generation allowed: False
-- Context pack: `not_applicable_before_style_choice`
-- Updated: 2026-12-08T09:28:14
+- Context pack: `waiting_for_style_choice`
+- Updated: 2026-12-08T09:35:49
