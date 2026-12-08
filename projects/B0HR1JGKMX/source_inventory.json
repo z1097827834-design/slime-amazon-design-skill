@@ -1,8 +1,33 @@
 {
   "version": 1,
   "run_identity": "B0HR1JGKMX-美国站-主图Aplus-20261208",
-  "generated_at": "2026-12-08T07:56:32",
-  "source_detection": "NO_SUPPORTED_PHOTOS",
-  "images": [],
+  "generated_at": "2026-12-08T08:04:56",
+  "source_detection": "MARKED_SOURCE_PATHS",
+  "images": [
+    {
+      "path": "素材/evidence-reference-01.jpg",
+      "sha256": "4f18ed2bc6ffc278307beef503f9182a467380adbbe05a85d506c90d221ce2a4",
+      "size_bytes": 947939,
+      "width": 2000,
+      "height": 2000,
+      "dimensions_error": null
+    },
+    {
+      "path": "素材/main-reference-01.jpg",
+      "sha256": "fce3926b7492d31955b8141aff31e933e5d8061c997be5923018ade87c7baa98",
+      "size_bytes": 1173260,
+      "width": 2000,
+      "height": 2000,
+      "dimensions_error": null
+    },
+    {
+      "path": "素材/package-reference-01.jpg",
+      "sha256": "fce3926b7492d31955b8141aff31e933e5d8061c997be5923018ade87c7baa98",
+      "size_bytes": 1173260,
+      "width": 2000,
+      "height": 2000,
+      "dimensions_error": null
+    }
+  ],
   "convertible_photos": []
 }

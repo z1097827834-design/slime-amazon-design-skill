@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "run_identity": "B0HR1JGKMX-美国站-主图Aplus-20261208",
+  "strategy": "MINIMAL_LIBRARY",
+  "selected_sources": [
+    "素材/main-reference-01.jpg",
+    "素材/evidence-reference-01.jpg",
+    "素材/package-reference-01.jpg"
+  ],
+  "source_hashes": {
+    "素材/main-reference-01.jpg": "fce3926b7492d31955b8141aff31e933e5d8061c997be5923018ade87c7baa98",
+    "素材/evidence-reference-01.jpg": "4f18ed2bc6ffc278307beef503f9182a467380adbbe05a85d506c90d221ce2a4",
+    "素材/package-reference-01.jpg": "fce3926b7492d31955b8141aff31e933e5d8061c997be5923018ade87c7baa98"
+  },
+  "notes": "3 张 2000x2000 纯白底合成渲染图（非多角度实拍）。所有出图必须保持：2 根横杆、99x37mm、板厚 1.4mm、中心 M10x1.0 内螺纹、左右长槽孔、⏚ GND 冲压标识、配件实数 26 件。英制 1/8 IP / 3/8\" 与实物 M10x1.0 冲突，禁止出现在任何图上。"
+}

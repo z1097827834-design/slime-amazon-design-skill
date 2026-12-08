@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "run_identity": "B0HR1JGKMX-美国站-主图Aplus-20261208",
+  "selected_sources": [
+    "素材/main-reference-01.jpg",
+    "素材/evidence-reference-01.jpg",
+    "素材/package-reference-01.jpg"
+  ],
+  "locks": [
+    {
+      "feature": "4-inch mounting crossbar geometry",
+      "source_path": "素材/main-reference-01.jpg",
+      "source_sha256": "fce3926b7492d31955b8141aff31e933e5d8061c997be5923018ade87c7baa98",
+      "must_preserve": [
+        "长条形平板，两端圆角，长 99mm、宽 37mm、厚 1.4mm",
+        "中心内螺纹孔 M10x1.0，孔口有倒角环",
+        "左右各一条长槽孔，两端半圆收口",
+        "左右各 2 个 #8-32 安装圆孔",
+        "中部偏右冲压 ⏚ GND 标识与 GND 字样",
+        "GND 下方 1 个圆孔 + 2 个冲压凸点",
+        "银色镀锌表面，带冲压/拉丝纹理"
+      ],
+      "forbidden_drift": [
+        "把 2 根横杆画成 4 根",
+        "把长槽孔画成圆孔或取消",
+        "改动或增加 GND 标识以外的徽标、认证标",
+        "改变板厚比例",
+        "在横杆上添加商标、型号、条码"
+      ]
+    },
+    {
+      "feature": "threaded pipe and fastener specifications",
+      "source_path": "素材/evidence-reference-01.jpg",
+      "source_sha256": "4f18ed2bc6ffc278307beef503f9182a467380adbbe05a85d506c90d221ce2a4",
+      "must_preserve": [
+        "螺纹管中空圆管、外螺纹、长 40mm、内螺纹 M10x1.0、内孔 Ø9.0mm",
+        "长螺丝 40mm、短螺丝 28mm，平头",
+        "内齿锁紧垫圈为外齿内孔型，不是平垫"
+      ],
+      "forbidden_drift": [
+        "把 M10x1.0 写成 1/8 IP 或 3/8 英寸",
+        "把螺纹管画成实心",
+        "把内齿垫圈画成平垫或弹簧垫圈",
+        "标注未确认的承重或认证数值"
+      ]
+    },
+    {
+      "feature": "package contents count 26 pieces",
+      "source_path": "素材/package-reference-01.jpg",
+      "source_sha256": "fce3926b7492d31955b8141aff31e933e5d8061c997be5923018ade87c7baa98",
+      "must_preserve": [
+        "2 横杆、2 螺纹管、2 长螺丝(40mm)、2 短螺丝(28mm)",
+        "2 绿色接地螺丝、4 黑色滚花拇指螺母、2 银色小六角螺母",
+        "4 大六角螺母、2 内齿锁紧垫圈、4 红色接线帽"
+      ],
+      "forbidden_drift": [
+        "把螺丝画成 8 颗（页面文案的 8 screws 与实物不符）",
+        "把拇指螺母画成普通六角螺母",
+        "更换接线帽颜色或形状",
+        "把接地螺丝画成银色"
+      ]
+    }
+  ]
+}

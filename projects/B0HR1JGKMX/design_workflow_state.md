@@ -2,18 +2,18 @@
 - Skill version: `1.0.0`
 - Mode: `FULL_FLOW`
 - Run identity: `B0HR1JGKMX-美国站-主图Aplus-20261208`
-- Stage: `INIT` — Project initialization
+- Stage: `REFERENCE_APPROVAL` — Reference manual approval
 - Status: `BLOCKED`
 - Scope: MAIN (1:1: 7, 4:5: 7); A+ Premium 7 modules / 10 desktop / 0 mobile
-- Reference route: `not decided`
+- Reference route: `MINIMAL_LIBRARY`
 - Selected style: not selected
 - Current batch: `none`
 - Slot progress: not started
 - Agent tasks: not used
-- Completed: production scope; product truth; competitor display logic; product facts confirmation
-- Missing: real product photo folder
-- Reason: Real product photos are not yet located.
-- Next action: Ask for or locate the real product photo folder, then refresh the state.
+- Completed: product photo folder; production scope; reference strategy; reference fidelity lock; product truth; white-background reference images; +7 more
+- Missing: 95_manual_approval.md with Status: APPROVED
+- Reason: The generated white-background reference set still needs explicit user approval.
+- Next action: Show the approved candidates and ask the user to approve or give correction notes.
 - Image generation allowed: False
 - Context pack: `not_applicable_before_style_choice`
-- Updated: 2026-12-08T08:00:09
+- Updated: 2026-12-08T08:09:36

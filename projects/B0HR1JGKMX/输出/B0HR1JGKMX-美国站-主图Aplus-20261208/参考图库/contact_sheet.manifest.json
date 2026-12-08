@@ -1,0 +1,25 @@
+{
+  "source_dir": "projects/B0HR1JGKMX/素材",
+  "contact_sheet": "projects/B0HR1JGKMX/输出/B0HR1JGKMX-美国站-主图Aplus-20261208/参考图库/contact_sheet.jpg",
+  "sheet_size": [
+    1120,
+    700
+  ],
+  "columns": 2,
+  "references": [
+    {
+      "index": 1,
+      "label": "Reference 01",
+      "display_label": "Reference 01: evidence-reference-01.jpg",
+      "file": "evidence-reference-01.jpg",
+      "original_path": "projects/B0HR1JGKMX/素材/evidence-reference-01.jpg"
+    },
+    {
+      "index": 2,
+      "label": "Reference 02",
+      "display_label": "Reference 02: main-reference-01.jpg",
+      "file": "main-reference-01.jpg",
+      "original_path": "projects/B0HR1JGKMX/素材/main-reference-01.jpg"
+    }
+  ]
+}

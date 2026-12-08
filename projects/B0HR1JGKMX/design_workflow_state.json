@@ -3,11 +3,12 @@
   "skill_version": "1.0.0",
   "mode": "FULL_FLOW",
   "project_root": "/home/user/slime-amazon-design-skill/projects/B0HR1JGKMX",
-  "updated_at": "2026-12-08T08:00:09",
+  "updated_at": "2026-12-08T08:09:36",
   "active_run": {
     "path": "active_run.json",
     "run_identity": "B0HR1JGKMX-美国站-主图Aplus-20261208",
     "active_paths": [
+      "素材",
       "输出/B0HR1JGKMX-美国站-主图Aplus-20261208"
     ],
     "include_root_files": true,
@@ -15,21 +16,30 @@
     "workflow_version": "1.0.0",
     "errors": []
   },
-  "stage": "INIT",
-  "stage_label": "Project initialization",
-  "stage_reason": "Real product photos are not yet located.",
+  "stage": "REFERENCE_APPROVAL",
+  "stage_label": "Reference manual approval",
+  "stage_reason": "The generated white-background reference set still needs explicit user approval.",
   "blocked": true,
-  "blocked_reason": "Real product photos are not yet located.",
+  "blocked_reason": "The generated white-background reference set still needs explicit user approval.",
   "missing": [
-    "real product photo folder"
+    "95_manual_approval.md with Status: APPROVED"
   ],
   "completed": [
+    "product photo folder",
     "production scope",
+    "reference strategy",
+    "reference fidelity lock",
     "product truth",
+    "white-background reference images",
+    "reference QC",
+    "product local detail locks",
     "competitor display logic",
-    "product facts confirmation"
+    "product facts confirmation",
+    "style sample A",
+    "style sample B",
+    "style sample C"
   ],
-  "next_action": "Ask for or locate the real product photo folder, then refresh the state.",
+  "next_action": "Show the approved candidates and ask the user to approve or give correction notes.",
   "selected_style": null,
   "production_scope": {
     "valid": true,
@@ -58,19 +68,15 @@
     }
   },
   "reference_strategy": {
-    "valid": false,
-    "path": null,
-    "strategy": null,
-    "errors": [
-      "file is missing"
-    ]
+    "valid": true,
+    "path": "reference_strategy.json",
+    "strategy": "MINIMAL_LIBRARY",
+    "errors": []
   },
   "reference_fidelity_lock": {
-    "valid": false,
-    "path": null,
-    "errors": [
-      "file is missing"
-    ]
+    "valid": true,
+    "path": "reference_fidelity_lock.json",
+    "errors": []
   },
   "visual_preference": {
     "required": true,
@@ -90,7 +96,10 @@
     "valid_branches": [],
     "errors": [
       "generation_ledger.jsonl is missing",
-      "style sample ledger requires the current visual_preference_profile.json"
+      "style sample ledger requires the current visual_preference_profile.json",
+      "no successful ledger evidence for style A: 输出/B0HR1JGKMX-美国站-主图Aplus-20261208/风格小样/style-A-catalog-clean.jpg",
+      "no successful ledger evidence for style B: 输出/B0HR1JGKMX-美国站-主图Aplus-20261208/风格小样/style-B-warm-install.jpg",
+      "no successful ledger evidence for style C: 输出/B0HR1JGKMX-美国站-主图Aplus-20261208/风格小样/style-C-trades-proof.jpg"
     ]
   },
   "production_plan": {
@@ -150,17 +159,50 @@
   "generation_gate_policy": "NO_SMOKE_GATES",
   "worker_documents": "ONLY_WHEN_ACTUAL_SUBAGENT_DISPATCH",
   "artifacts": {
+    "product photo folder": [
+      "素材"
+    ],
     "production scope": [
       "production_scope.json"
     ],
+    "reference strategy": [
+      "reference_strategy.json"
+    ],
+    "reference fidelity lock": [
+      "reference_fidelity_lock.json"
+    ],
     "product truth": [
-      "产品事实确认.md"
+      "产品事实确认.md",
+      "01_product_truth.md"
+    ],
+    "white-background reference images": [
+      "素材/main-reference-01.jpg",
+      "输出/B0HR1JGKMX-美国站-主图Aplus-20261208/参考图库/contact_sheet.jpg",
+      "输出/B0HR1JGKMX-美国站-主图Aplus-20261208/白底参考/angle-reference-01.jpg",
+      "输出/B0HR1JGKMX-美国站-主图Aplus-20261208/白底参考/main-reference-01.jpg",
+      "输出/B0HR1JGKMX-美国站-主图Aplus-20261208/白底参考/structure-reference-01.jpg"
+    ],
+    "reference QC": [
+      "91_reference_qc_report.md"
+    ],
+    "product local detail locks": [
+      "03_product_detail_locks.md"
     ],
     "competitor display logic": [
-      "竞品卖点与展示逻辑整理.md"
+      "竞品卖点与展示逻辑整理.md",
+      "competitor_display_logic.md"
     ],
     "product facts confirmation": [
       "产品事实确认.md"
+    ],
+    "style sample A": [
+      "输出/B0HR1JGKMX-美国站-主图Aplus-20261208/风格小样/style-A-catalog-clean.jpg"
+    ],
+    "style sample B": [
+      "输出/B0HR1JGKMX-美国站-主图Aplus-20261208/风格小样/style-B-warm-install.jpg"
+    ],
+    "style sample C": [
+      "输出/B0HR1JGKMX-美国站-主图Aplus-20261208/风格小样/style-C-trades-proof.jpg"
     ]
   }
 }
